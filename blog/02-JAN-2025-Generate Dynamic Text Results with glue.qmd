@@ -2,7 +2,7 @@
 title: "Generate Dynamic Text Results with glue and lapply in R"
 date: 02-JAN-2025
 categories: [R, Tidyverse, glue, "Automation & Reproducible Workflows"]
-description: " "
+description: "Turning data into ready-to-report sentences with glue() and glue_collapse(), and preparing multiple datasets with lapply() for Quarto or R Markdown reports."
 format: html
 ---
 

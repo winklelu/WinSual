@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+// WinSual brand colors (measured from logo, 2026-12-27)
+$ws-sage:       #647D6B;
+$ws-sage-dark:  #4A6152;   // text links: readable on white
+$ws-terracotta: #D6662B;
+$ws-mist:       #DFE1DC;
+$ws-ink:        #2F3A33;
+
+$primary:   $ws-sage;
+$secondary: #6B756E;
+$body-color: $ws-ink;
+$headings-color: $ws-ink;
+$link-color: $ws-sage-dark;
+$link-hover-color: $ws-terracotta;
+
+$navbar-bg: $ws-mist;
+$navbar-fg: $ws-ink;
+$navbar-hl: $ws-sage-dark;
+$footer-bg: #F4F5F2;
+$footer-fg: #6B756E;
+
+/*-- scss:rules --*/
+.navbar-brand .navbar-title { font-weight: 600; letter-spacing: 0.01em; }
+.navbar-logo { max-height: 30px; }
+.navbar { border-bottom: 1px solid rgba(47,58,51,0.08); }
+
+.btn-primary { --bs-btn-hover-bg: #{$ws-sage-dark}; --bs-btn-hover-border-color: #{$ws-sage-dark}; }
+
+// listing categories & badges in brand green
+.quarto-listing-category .category.active,
+.quarto-category { color: $ws-sage-dark; }
+.listing-categories .listing-category { border-color: rgba(100,125,107,0.4); color: $ws-sage-dark; }
+
+// about-page link buttons (homepage hero)
+.quarto-about-solana .about-links .about-link { border-color: rgba(100,125,107,0.5); color: $ws-sage-dark; }
+.quarto-about-solana .about-links .about-link:hover { border-color: $ws-terracotta; color: $ws-terracotta; }

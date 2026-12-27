@@ -27,6 +27,8 @@ website:
     anonymize-ip: true
 
   navbar:
+    logo: images/logo-mark.png
+    logo-alt: "WinSual logo"
     left:
       - href: index.qmd
         text: Home
@@ -49,6 +51,6 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: [cosmo, brand.scss]
     toc: false
     css: styles.css

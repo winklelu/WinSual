@@ -2,7 +2,7 @@
 title: "🧧 Happy Lunar New Year! Let’s Code the Zodiac in R 🐍"
 date: 2025-02-01
 categories: [R, hash, Zodiac, "Automation & Reproducible Workflows"]
-description: " "
+description: "A Lunar New Year coding challenge: mapping any year to its Chinese zodiac animal in R with vectors, modulo arithmetic, and the {hash} package."
 format: html
 ---
 

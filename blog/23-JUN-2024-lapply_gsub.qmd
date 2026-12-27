@@ -2,7 +2,7 @@
 title: "Efficiently Apply the Same Function to Multiple Datasets in R"
 date: 23-JUN-2024
 categories: [R, lapply, gsub, "Automation & Reproducible Workflows"]
-description: " "
+description: "Applying the same cleaning and calculation to many datasets at once with lapply() and gsub() — less repeated code and fewer mistakes, shown with a BMI example."
 format: html
 ---
 

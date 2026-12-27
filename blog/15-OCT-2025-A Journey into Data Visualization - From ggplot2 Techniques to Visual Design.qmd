@@ -3,6 +3,7 @@ title: "A Journey into Data Visualization: From ggplot2 Techniques to Visual Des
 subtitle: "30 Days of ggplot2 — From Plotting to Visual Thinking"
 author: "Winkle Lu"
 date: "2025-10-15"
+description: "30 days of ggplot2 practice — from plotting techniques to visual design and visual thinking."
 categories: [R, ggplot2, Visualization, Learning, "Data Review & Visualization"]
 format:
   html:
@@ -10,7 +11,6 @@ format:
     toc-title: "On this page"
     code-fold: true
     code-tools: true
-    theme: flatly
     smooth-scroll: true
 ---
 <img src="../images/ggplot2.jpg" width="600px" style="margin-bottom: 1em; border-radius: 8px;">

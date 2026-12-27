@@ -2,7 +2,7 @@
 title: "Plot-Table Highlighting in Shiny"
 date: 04-MAY-2025
 categories: [R, DT, Shiny, plotly, "Data Review & Visualization"]
-description: " "
+description: "Linking a clickable plotly chart to a DT table in Shiny, so clicking a point highlights the matching record — a faster way to review clinical data."
 format: html
 ---
 
