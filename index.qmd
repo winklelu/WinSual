@@ -12,9 +12,6 @@ about:
     - icon: github
       text: Github
       href: https://github.com/winklelu
-    - icon: file-earmark-pdf
-      text: Download CV
-      href: "https://winklelu.github.io/WinSual/files/CV_Winkle%20Lu_Statistical%20Programmer_20261019_ForReferenceOnly.pdf"
     - icon: envelope
       text: winsualviz@gmail.com
       href: mailto:winsualviz@gmail.com
@@ -78,8 +75,7 @@ WinSual shares the workflows, tools, and lessons that make those steps faster, t
 
 ```{=html}
 <div class="ws-trust">
-<div><strong>13+ years</strong><span>clinical trial programming, Phase I–III</span></div>
-<div><strong>CRO &amp; pharma</strong><span>PAREXEL, Athenex, Junshi</span></div>
+<div><strong>13+ years</strong><span>clinical trial programming at multinational CROs and pharmaceutical companies, Phase I–III</span></div>
 <div><strong>NEJM</strong><span>led programming for a published COVID-19 Phase III trial</span></div>
 <div><strong>Global stages</strong><span>useR!, R/Pharma, ShinyConf, PharmaSUG</span></div>
 </div>
