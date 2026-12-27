@@ -620,7 +620,7 @@
     "href": "work.html",
     "title": "Work",
     "section": "",
-    "text": "Each piece of work starts from a problem clinical teams run into, and uses one or more steps of my approach: Design → Clarify → Show → Support.\nFull case write-ups are on the way. For now, each link goes to the talk or article that explains the approach.\n\n\nDesign · Show\nEvery data update means days of waiting for reports\nModular monitoring reports built with R, Quarto, and YAML. Presented at useR! 2026 (Lightning Talk).\nSee the approach →\n\n\nClarify · Support\nData errors surface only after SDTM is done\nChecking raw CRF data against CDISC rules before SDTM is built, with a local LLM and human review. Presented at R/Pharma 2026 APAC.\nSee the approach →\n\n\nShow · Support\nReviewing one patient means flipping through many listings\nAn interactive patient timeline built with R and D3.js. Presented at useR! 2026 (Poster) and ShinyConf 2025.\nSee the approach →\n\n\nDesign · Support\nChange one condition, and the same table has to be rebuilt and rechecked\nConfig-driven repeated outputs with R, YAML, and Quarto.\nSee the approach →\n\n\nWant to see the tools themselves? Browse the free templates in WinViz Lab."
+    "text": "Each piece starts from a problem clinical teams often run into, and uses one or more steps of this approach: Design → Clarify → Show → Support.\nMore detailed write-ups are on the way. For now, each link goes to the talk or article where the approach was shared.\n\n\nDesign · Show\nEvery data update means days of waiting for reports\nModular monitoring reports built with R, Quarto, and YAML. Presented at useR! 2026 (Lightning Talk).\nSee the approach →\n\n\nClarify · Support\nData errors surface only after SDTM is done\nChecking raw CRF data against CDISC rules before SDTM is built, with a local LLM and human review. Presented at R/Pharma 2026 APAC.\nSee the approach →\n\n\nShow · Support\nReviewing one patient means flipping through many listings\nAn interactive patient timeline built with R and D3.js. Presented at useR! 2026 (Poster) and ShinyConf 2025.\nSee the approach →\n\n\nDesign · Support\nChange one condition, and the same table has to be rebuilt and rechecked\nConfig-driven repeated outputs with R, YAML, and Quarto.\nSee the approach →\n\n\nWant to see the tools themselves? Browse the free templates in WinViz Lab."
   },
   {
     "objectID": "tools/forest-plot/forest_report.html#report-information",
@@ -634,7 +634,7 @@
     "href": "tools/forest-plot/forest_report.html#review-conditions",
     "title": "Clinical Subgroup Forest Plot Report",
     "section": "Review Conditions",
-    "text": "Review Conditions\n\nThis section records the exact parameters used to generate this report. Any future reproduction using the same forest_config.yaml will produce identical results.\n\n\n\n\n\n\nParameter\nValue\n\n\n\n\nAnalysis Endpoint\nOS\n\n\nEndpoint Label\nOverall Survival\n\n\nAnalysis Set\nIntention-To-Treat Analysis Set\n\n\nCancer Type Filter\nALL\n\n\nCancer Type Label\nAll Cancer Types\n\n\nTreatment Arm\nDrug A\n\n\nControl Arm\nDrug B\n\n\nReference Arm (Cox)\nDrug B\n\n\nCI Level\n95%\n\n\nStatistical Model\nunstratified\n\n\nSubgroups\nAge Years, Sex, Race, ECOG Status\n\n\nGenerated At\n2026-12-27 15:50"
+    "text": "Review Conditions\n\nThis section records the exact parameters used to generate this report. Any future reproduction using the same forest_config.yaml will produce identical results.\n\n\n\n\n\n\nParameter\nValue\n\n\n\n\nAnalysis Endpoint\nOS\n\n\nEndpoint Label\nOverall Survival\n\n\nAnalysis Set\nIntention-To-Treat Analysis Set\n\n\nCancer Type Filter\nALL\n\n\nCancer Type Label\nAll Cancer Types\n\n\nTreatment Arm\nDrug A\n\n\nControl Arm\nDrug B\n\n\nReference Arm (Cox)\nDrug B\n\n\nCI Level\n95%\n\n\nStatistical Model\nunstratified\n\n\nSubgroups\nAge Years, Sex, Race, ECOG Status\n\n\nGenerated At\n2026-12-27 16:17"
   },
   {
     "objectID": "tools/forest-plot/forest_report.html#dataset-summary",
@@ -667,37 +667,37 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Winkle Lu",
+    "title": "WinSual",
     "section": "",
-    "text": "LinkedIn\n  \n  \n    \n     Github\n  \n  \n    \n     Download CV\n  \n  \n    \n     winsualviz@gmail.com\n  \n\n      \nMore than 13 years of clinical trial programming across CRO and pharma taught me where the time goes: waiting for reports, reworking datasets, and flipping through listings to answer one question.\nThrough WinSual, I turn those steps into workflows that are faster, traceable, and easy to review."
+    "text": "LinkedIn\n  \n  \n    \n     Github\n  \n  \n    \n     Download CV\n  \n  \n    \n     winsualviz@gmail.com\n  \n\n      \nBuilt on more than 13 years of clinical trial programming across CRO and pharma, WinSual starts from where the time goes: waiting for reports, reworking datasets, and flipping through listings to answer one question.\nWinSual shares the workflows, tools, and lessons that make those steps faster, traceable, and easier to review."
   },
   {
-    "objectID": "index.html#how-i-work",
-    "href": "index.html#how-i-work",
-    "title": "Winkle Lu",
-    "section": "How I work",
-    "text": "How I work\n\n1Design the workflowLess rework, less waiting\n→\n2Clarify the dataFind problems early\n→\n3Show what mattersSee it at a glance, no listing hunts\n→\n4Support the decisionGrounded and traceable\n\n\nEvery report is a decision snapshot."
+    "objectID": "index.html#the-winsual-approach",
+    "href": "index.html#the-winsual-approach",
+    "title": "WinSual",
+    "section": "The WinSual approach",
+    "text": "The WinSual approach\n\n1Design the workflowLess rework, less waiting\n→\n2Clarify the dataFind problems early\n→\n3Show what mattersSee it at a glance, no listing hunts\n→\n4Support the decisionGrounded and traceable\n\n\nEvery report is a decision snapshot."
   },
   {
-    "objectID": "index.html#problems-ive-solved",
-    "href": "index.html#problems-ive-solved",
-    "title": "Winkle Lu",
-    "section": "Problems I’ve solved",
-    "text": "Problems I’ve solved\n\n\nDesign · Show\nEvery data update means days of waiting for reports\nModular monitoring reports built with R, Quarto, and YAML.\nSee the approach →\n\n\nClarify · Support\nData errors surface only after SDTM is done\nChecking raw CRF data against CDISC rules before SDTM is built, with human review.\nSee the approach →\n\n\nShow · Support\nReviewing one patient means flipping through many listings\nAn interactive patient timeline that brings visits, adverse events, and outcomes together.\nSee the approach →\n\n\n\nAll work →"
+    "objectID": "index.html#what-winsual-has-shared",
+    "href": "index.html#what-winsual-has-shared",
+    "title": "WinSual",
+    "section": "What WinSual has shared",
+    "text": "What WinSual has shared\n\n\nDesign · Show\nEvery data update means days of waiting for reports\nModular monitoring reports built with R, Quarto, and YAML.\nSee the approach →\n\n\nClarify · Support\nData errors surface only after SDTM is done\nChecking raw CRF data against CDISC rules before SDTM is built, with human review.\nSee the approach →\n\n\nShow · Support\nReviewing one patient means flipping through many listings\nAn interactive patient timeline that brings visits, adverse events, and outcomes together.\nSee the approach →\n\n\n\nAll shared work →"
   },
   {
-    "objectID": "index.html#why-work-with-me",
-    "href": "index.html#why-work-with-me",
-    "title": "Winkle Lu",
-    "section": "Why work with me",
-    "text": "Why work with me\n\n13+ yearsclinical trial programming, Phase I–III\nCRO & pharmaPAREXEL, Athenex, Junshi\nNEJMled programming for a published COVID-19 Phase III trial\nGlobal stagesuseR!, R/Pharma, ShinyConf, PharmaSUG\n\n\nMore about me →"
+    "objectID": "index.html#background",
+    "href": "index.html#background",
+    "title": "WinSual",
+    "section": "Background",
+    "text": "Background\n\n13+ yearsclinical trial programming, Phase I–III\nCRO & pharmaPAREXEL, Athenex, Junshi\nNEJMled programming for a published COVID-19 Phase III trial\nGlobal stagesuseR!, R/Pharma, ShinyConf, PharmaSUG\n\n\nAbout WinSual →"
   },
   {
-    "objectID": "index.html#get-in-touch",
-    "href": "index.html#get-in-touch",
-    "title": "Winkle Lu",
-    "section": "Get in touch",
-    "text": "Get in touch\nHave a workflow that feels slower than it should? I’d be glad to hear about it.\nGet in touch LinkedIn"
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "WinSual",
+    "section": "Let’s connect",
+    "text": "Let’s connect\nWinSual welcomes conversations about clinical programming, data review, and reproducible workflows. Feel free to say hello.\nGet in touch LinkedIn"
   },
   {
     "objectID": "blog/13-Sep-2025-Exploring cols4all for Better Data Visualization.html",
@@ -1299,7 +1299,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "I’m Winkle Lu, founder of WinSual. With over a decade of experience in clinical trial programming across CRO and pharmaceutical environments, I specialize in SAS programming, CDISC standards, and regulatory delivery across Phase I–III studies.\nBuilding on this foundation, I use R, Shiny, Quarto, and D3.js to improve clinical data review, automate repetitive workflows, and make complex clinical data easier to understand.\nDownload CV  My Journey  Talks"
+    "text": "WinSual is a space for sharing ideas, tools, and lessons from clinical programming. It draws on over a decade of experience in clinical trial programming across CRO and pharmaceutical environments, specializing in SAS programming, CDISC standards, and regulatory delivery across Phase I–III studies.\nBuilding on this foundation, WinSual uses R, Shiny, Quarto, and D3.js to improve clinical data review, automate repetitive workflows, and make complex clinical data easier to understand.\nDownload CV  My Journey  Talks"
   },
   {
     "objectID": "about.html#current-focus",

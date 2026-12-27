@@ -29,3 +29,9 @@ main a { overflow-wrap: anywhere; word-break: break-word; }
 main p, main li { overflow-wrap: break-word; }
 main pre { overflow-x: auto; }
 main :not(pre) > code { white-space: normal; overflow-wrap: anywhere; word-break: break-word; }
+
+/* About page photo */
+.about-photo, img.about-photo { float: right; width: 200px; max-width: 40%; margin: 0 0 1rem 1.5rem; border-radius: 10px; }
+@media (max-width: 640px) { .about-photo, img.about-photo { float: none; display: block; width: 60%; max-width: 240px; margin: 0 auto 1rem; } }
+/* Homepage hero logo: show whole logo, no crop */
+#hero-heading .about-image, .quarto-about-solana .about-image { object-fit: contain; background: #DFE1DC; border-radius: 12px; box-shadow: none; }

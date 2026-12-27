@@ -1,9 +1,10 @@
 ---
-title: "Winkle Lu"
+title: "WinSual"
 about:
   id: hero-heading
   template: solana
-  image: winkle.jpg
+  image: images/logo-full.png
+  image-alt: "WinSual logo"
   links:
     - icon: LinkedIn
       text: LinkedIn
@@ -20,17 +21,17 @@ about:
     
 ---
 
-### I fix the slow, repetitive steps in clinical data workflows.
+### WinSual shares practical ways to fix the slow, repetitive steps in clinical data workflows.
 
 :::{#hero-heading}
 
-More than 13 years of clinical trial programming across CRO and pharma taught me where the time goes: waiting for reports, reworking datasets, and flipping through listings to answer one question.
+Built on more than 13 years of clinical trial programming across CRO and pharma, WinSual starts from where the time goes: waiting for reports, reworking datasets, and flipping through listings to answer one question.
 
-Through WinSual, I turn those steps into workflows that are faster, traceable, and easy to review.
+WinSual shares the workflows, tools, and lessons that make those steps faster, traceable, and easier to review.
 
 :::
 
-## How I work
+## The WinSual approach
 
 ```{=html}
 <div class="ws-steps">
@@ -46,7 +47,7 @@ Through WinSual, I turn those steps into workflows that are faster, traceable, a
 
 <p class="ws-tagline">Every report is a decision snapshot.</p>
 
-## Problems I've solved
+## What WinSual has shared
 
 ```{=html}
 <div class="ws-cases">
@@ -71,9 +72,9 @@ Through WinSual, I turn those steps into workflows that are faster, traceable, a
 </div>
 ```
 
-<p><a href="work.qmd">All work →</a></p>
+<p><a href="work.qmd">All shared work →</a></p>
 
-## Why work with me
+## Background
 
 ```{=html}
 <div class="ws-trust">
@@ -84,11 +85,11 @@ Through WinSual, I turn those steps into workflows that are faster, traceable, a
 </div>
 ```
 
-<p><a href="about.qmd">More about me →</a></p>
+<p><a href="about.qmd">About WinSual →</a></p>
 
-## Get in touch
+## Let's connect
 
-Have a workflow that feels slower than it should? I'd be glad to hear about it.
+WinSual welcomes conversations about clinical programming, data review, and reproducible workflows. Feel free to say hello.
 
 <a class="btn btn-primary ws-cta" href="mailto:winsualviz@gmail.com">Get in touch</a>
 <a class="btn btn-outline-secondary ws-cta" href="https://www.linkedin.com/in/winsual/" target="_blank" rel="noopener">LinkedIn</a>

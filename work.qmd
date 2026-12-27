@@ -1,11 +1,11 @@
 ---
 title: "Work"
-description: "Clinical data workflow problems I've solved, and how."
+description: "Approaches to common clinical data workflow problems, shared through talks and articles."
 ---
 
-Each piece of work starts from a problem clinical teams run into, and uses one or more steps of my approach: **Design → Clarify → Show → Support**.
+Each piece starts from a problem clinical teams often run into, and uses one or more steps of this approach: **Design → Clarify → Show → Support**.
 
-Full case write-ups are on the way. For now, each link goes to the talk or article that explains the approach.
+More detailed write-ups are on the way. For now, each link goes to the talk or article where the approach was shared.
 
 ```{=html}
 <div class="ws-cases">

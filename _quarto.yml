@@ -5,21 +5,21 @@ project:
   post-render: _post-render.R
 
 website:
-  title: "WinSual – Winkle Lu"
+  title: "WinSual"
   site-url: "https://winklelu.github.io/WinSual/"
-  description: "Winkle Lu – Statistical Programming Manager specializing in CDISC standards, clinical data visualization, R, Shiny, and regulatory submissions for Pharma and Biotech."
+  description: "WinSual shares practical ways to fix slow, repetitive steps in clinical data workflows: CDISC standards, clinical data visualization, R, Shiny, and Quarto."
   favicon: "favicon.ico"
 
   open-graph:
-    title: "WinSual – Winkle Lu"
+    title: "WinSual"
     description: "Clinical data visualization, CDISC standards, R/Shiny tools, and statistical programming for Pharma & Biotech."
-    image: "winkle.jpg"
+    image: "images/og-logo.jpg"
     locale: "en_US"
 
   twitter-card:
-    title: "WinSual – Winkle Lu"
+    title: "WinSual"
     description: "Clinical data visualization, CDISC standards, R/Shiny tools, and statistical programming for Pharma & Biotech."
-    image: "winkle.jpg"
+    image: "images/og-logo.jpg"
     card-style: summary
 
   google-analytics:

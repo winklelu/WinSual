@@ -2,9 +2,11 @@
 title: "About"
 ---
 
-I'm Winkle Lu, founder of WinSual. With over a decade of experience in clinical trial programming across CRO and pharmaceutical environments, I specialize in SAS programming, CDISC standards, and regulatory delivery across Phase I–III studies.
+![](winkle.jpg){.about-photo fig-alt="Photo of the person behind WinSual"}
 
-Building on this foundation, I use R, Shiny, Quarto, and D3.js to improve clinical data review, automate repetitive workflows, and make complex clinical data easier to understand.
+WinSual is a space for sharing ideas, tools, and lessons from clinical programming. It draws on over a decade of experience in clinical trial programming across CRO and pharmaceutical environments, specializing in SAS programming, CDISC standards, and regulatory delivery across Phase I–III studies.
+
+Building on this foundation, WinSual uses R, Shiny, Quarto, and D3.js to improve clinical data review, automate repetitive workflows, and make complex clinical data easier to understand.
 
 <p>
 <a class="btn btn-outline-secondary btn-sm" href="https://winklelu.github.io/WinSual/files/CV_Winkle%20Lu_Statistical%20Programmer_20261019_ForReferenceOnly.pdf"><i class="bi bi-file-earmark-pdf"></i> Download CV</a>
