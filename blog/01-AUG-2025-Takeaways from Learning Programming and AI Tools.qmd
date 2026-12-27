@@ -72,7 +72,7 @@ This was the most valuable part for me. Developers can start by defining the fol
 
     這些規則可根據公司標準、團隊風格或個人開發習慣自行制定，也能參考以下資源調整：
 
-    -   [Cursor Rules Directory](https://cursor.directory/rules)
+    -   [Cursor (now Grok Build) Rules Directory](https://cursor.directory/rules)
 
     -   [GitHub Copilot Best Practices](https://github.com/github/awesome-copilot)
 
@@ -82,7 +82,7 @@ This was the most valuable part for me. Developers can start by defining the fol
 
     These rules can be based on company standards, team preferences, or personal habits. We can also refer to these resources for inspiration:
 
-    -   [Cursor Rules Directory](https://cursor.directory/rules)
+    -   [Cursor (now Grok Build) Rules Directory](https://cursor.directory/rules)
 
     -   [GitHub Copilot Best Practices](https://github.com/github/awesome-copilot)
 

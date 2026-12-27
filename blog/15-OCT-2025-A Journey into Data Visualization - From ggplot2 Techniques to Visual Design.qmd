@@ -62,7 +62,7 @@ I explored several extensions that greatly expand ggplot2’s expressive power:
 
 One major highlight during the challenge was the release of **ggplot2 4.0.0**,  
 which marked a significant evolution in the package’s design and structure.  
-Here are some key updates from the [official announcement](https://lnkd.in/gRZW54DQ):
+Here are some key updates from the [official announcement](https://www.tidyverse.org/blog/2025/09/ggplot2-4-0-0/):
 
 1️⃣ **Transition from S3 to S7** object system — offering stricter type validation and more flexibility for developers.  
 2️⃣ **Theme system overhaul** — introducing _ink/paper/accent_ logic and new helpers like `theme_sub_axis()`.  
