@@ -20,81 +20,75 @@ about:
     
 ---
 
-### I help clinical teams work with greater efficiency — through automated workflows and interactive visualizations built with R, Shiny, Quarto, and D3.js.
-
+### I fix the slow, repetitive steps in clinical data workflows.
 
 :::{#hero-heading}
 
-With over a decade of experience in clinical trial programming across CRO and pharmaceutical environments, I specialize in SAS programming, CDISC standards, and regulatory delivery across Phase I–III studies.
+More than 13 years of clinical trial programming across CRO and pharma taught me where the time goes: waiting for reports, reworking datasets, and flipping through listings to answer one question.
 
-Building on this foundation, I use R, Python, Shiny, Quarto, and D3.js to improve clinical data review, automate repetitive workflows, and make complex clinical data easier to understand.
-
-Explore my work below, or connect with me on LinkedIn to exchange ideas about clinical programming, data quality, and workflow innovation.
-
-## Explore by Topic
-
-<div class="wh-topic-links" style="margin: 0.5em 0 1.25em 0;">
-<a href="#" style="display:block; padding: 0.45em 0; text-decoration:none;" onclick="location.href = 'blog/#category=' + encodeURIComponent('Clinical Programming & Regulatory Delivery'); return false;">Clinical Programming &amp; Regulatory Delivery →</a>
-<a href="#" style="display:block; padding: 0.45em 0; text-decoration:none;" onclick="location.href = 'blog/#category=' + encodeURIComponent('Data Review & Visualization'); return false;">Data Review &amp; Visualization →</a>
-<a href="#" style="display:block; padding: 0.45em 0; text-decoration:none;" onclick="location.href = 'blog/#category=' + encodeURIComponent('Automation & Reproducible Workflows'); return false;">Automation &amp; Reproducible Workflows →</a>
-<a href="#" style="display:block; padding: 0.45em 0; text-decoration:none;" onclick="location.href = 'blog/#category=' + encodeURIComponent('Quality Leadership & Industry Practice'); return false;">Quality, Leadership &amp; Industry Practice →</a>
-</div>
-
-<div style="margin-top: 1em;">
-<a href="blog/" style="display:block; padding: 0.2em 0; text-decoration:none;">All Blog Articles →</a>
-<a href="Speaker.qmd" style="display:block; padding: 0.2em 0; text-decoration:none;">Conference Talks &amp; Posters →</a>
-<div style="font-size: 0.85em; color: #6c757d; padding-left: 0.05em; font-style: italic;">useR!, R/Pharma, ShinyConf, PharmaSUG</div>
-</div>
-
-## Current Focus
-
-- Clinical Data Visualization
-- Validation Strategy
-- Modular Workflow Design
-
-## Performance Summary
-
-Clinical Research Organization | Pharmaceutical Company | Statistical Programming
-
-- 12 years of clinical trial programming experience with deep expertise in SDTM, ADaM, and regulatory submission.
-
-- Led an 18-member team to complete COVID-19 Phase III programming within 3 months; results published in NEJM.
-
-- Co-led a regulatory-requested RWE study during the COVID-19 program; standardized unstructured hospital RWD through a complete SDTM, ADaM, and TLF pipeline in alignment with regulatory data governance requirements.
-
-- Skilled at cross-functional collaboration, providing medical-monitor support and creating publication-ready output.
-
-- Developed automation tools including an aCRF mapping system and review validation tools, boosting efficiency by 60%.
-
-- Presented at R/Pharma 2024 and ShinyConf 2025, demonstrating advanced R Shiny proficiency.
-
-- Delivered two presentations at useR! 2026 in Warsaw: a Lightning Talk, "Reproducible Clinical Data Review: A Modular R and Quarto Workflow for Transparent Reporting," and a Poster, "Patient Timeline Visualization: Presenting Individual and Population-Level Clinical Trial Journeys with R and D3.js."
-
-- Presented at R/Pharma 2026 APAC on applying local LLMs in clinical trials, combining LLMs with CDISC rules and human review to detect compliance issues in raw CRF data before SDTM is built.
-
-- Promoted at three consecutive companies (PAREXEL, Athenex, Junshi), advancing from Programmer to Statistical Programming Manager.
-
-## Therapeutic Area
-
-Oncology, Cardiovascular, Immunology, Dermatology, Endocrinology, Nephrology, and more — across 12+ years of clinical trial programming.
-
-## Publications
-
-- Winkle Lu, Upstream Detection of CDISC Compliance Issues: Raw Data Quality Review with Local LLM and R, R/Pharma 2026 APAC.
-
-- Winkle Lu, Reproducible Clinical Data Review: A Modular R and Quarto Workflow for Transparent Reporting (Lightning Talk), useR! 2026.
-
-- Winkle Lu, Patient Timeline Visualization: Presenting Individual and Population-Level Clinical Trial Journeys with R and D3.js (Poster), useR! 2026.
-
-- Winkle Lu, Reviewing Clinical Data Efficiently with Shiny, ShinyConf 2025.
-
-- Winkle Lu, Presenting Clinical Results via CDISC-Compliant Shiny Apps, R/Pharma 2024.
-
-- Zhi-Sheng (Winkle) Lu, 2018, Combining quality of productivity and efficiency under highly pressure of lacking time – discussion by view of first-time quality, PharmaSUG – Beijing.
-
-- Shu-Hui Wen, Zhi-Sheng (Winkle) Lu, 2011, Factors affecting the effective number of tests in genetic association studies: A comparative study of three PCA-based methods, Journal of Human Genetics, 56, 428–435 [SCI].
-
-
+Through WinSual, I turn those steps into workflows that are faster, traceable, and easy to review.
 
 :::
 
+## How I work
+
+```{=html}
+<div class="ws-steps">
+<div class="ws-step"><div class="ws-step-num">1</div><div class="ws-step-title">Design the workflow</div><div class="ws-step-text">Less rework, less waiting</div></div>
+<div class="ws-arrow">→</div>
+<div class="ws-step"><div class="ws-step-num">2</div><div class="ws-step-title">Clarify the data</div><div class="ws-step-text">Find problems early</div></div>
+<div class="ws-arrow">→</div>
+<div class="ws-step"><div class="ws-step-num">3</div><div class="ws-step-title">Show what matters</div><div class="ws-step-text">See it at a glance, no listing hunts</div></div>
+<div class="ws-arrow">→</div>
+<div class="ws-step"><div class="ws-step-num">4</div><div class="ws-step-title">Support the decision</div><div class="ws-step-text">Grounded and traceable</div></div>
+</div>
+```
+
+<p class="ws-tagline">Every report is a decision snapshot.</p>
+
+## Problems I've solved
+
+```{=html}
+<div class="ws-cases">
+<a class="ws-case" href="blog/useR-Lightning-Talk-JUL-2026-Reproducible-Clinical-Data-Review.qmd">
+<div class="ws-case-steps">Design · Show</div>
+<div class="ws-case-title">Every data update means days of waiting for reports</div>
+<div class="ws-case-text">Modular monitoring reports built with R, Quarto, and YAML.</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+<a class="ws-case" href="blog/16-Oct-2026-Upstream-Detection-of-CDISC-Compliance-Issues.qmd">
+<div class="ws-case-steps">Clarify · Support</div>
+<div class="ws-case-title">Data errors surface only after SDTM is done</div>
+<div class="ws-case-text">Checking raw CRF data against CDISC rules before SDTM is built, with human review.</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+<a class="ws-case" href="blog/useR-Poster-JUL-2026-Patient-Timeline-Visualization.qmd">
+<div class="ws-case-steps">Show · Support</div>
+<div class="ws-case-title">Reviewing one patient means flipping through many listings</div>
+<div class="ws-case-text">An interactive patient timeline that brings visits, adverse events, and outcomes together.</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+</div>
+```
+
+<p><a href="work.qmd">All work →</a></p>
+
+## Why work with me
+
+```{=html}
+<div class="ws-trust">
+<div><strong>13+ years</strong><span>clinical trial programming, Phase I–III</span></div>
+<div><strong>CRO &amp; pharma</strong><span>PAREXEL, Athenex, Junshi</span></div>
+<div><strong>NEJM</strong><span>led programming for a published COVID-19 Phase III trial</span></div>
+<div><strong>Global stages</strong><span>useR!, R/Pharma, ShinyConf, PharmaSUG</span></div>
+</div>
+```
+
+<p><a href="about.qmd">More about me →</a></p>
+
+## Get in touch
+
+Have a workflow that feels slower than it should? I'd be glad to hear about it.
+
+<a class="btn btn-primary ws-cta" href="mailto:winsualviz@gmail.com">Get in touch</a>
+<a class="btn btn-outline-secondary ws-cta" href="https://www.linkedin.com/in/winsual/" target="_blank" rel="noopener">LinkedIn</a>

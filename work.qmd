@@ -1,0 +1,39 @@
+---
+title: "Work"
+description: "Clinical data workflow problems I've solved, and how."
+---
+
+Each piece of work starts from a problem clinical teams run into, and uses one or more steps of my approach: **Design → Clarify → Show → Support**.
+
+Full case write-ups are on the way. For now, each link goes to the talk or article that explains the approach.
+
+```{=html}
+<div class="ws-cases">
+<a class="ws-case" href="blog/useR-Lightning-Talk-JUL-2026-Reproducible-Clinical-Data-Review.qmd">
+<div class="ws-case-steps">Design · Show</div>
+<div class="ws-case-title">Every data update means days of waiting for reports</div>
+<div class="ws-case-text">Modular monitoring reports built with R, Quarto, and YAML. Presented at useR! 2026 (Lightning Talk).</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+<a class="ws-case" href="blog/16-Oct-2026-Upstream-Detection-of-CDISC-Compliance-Issues.qmd">
+<div class="ws-case-steps">Clarify · Support</div>
+<div class="ws-case-title">Data errors surface only after SDTM is done</div>
+<div class="ws-case-text">Checking raw CRF data against CDISC rules before SDTM is built, with a local LLM and human review. Presented at R/Pharma 2026 APAC.</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+<a class="ws-case" href="blog/useR-Poster-JUL-2026-Patient-Timeline-Visualization.qmd">
+<div class="ws-case-steps">Show · Support</div>
+<div class="ws-case-title">Reviewing one patient means flipping through many listings</div>
+<div class="ws-case-text">An interactive patient timeline built with R and D3.js. Presented at useR! 2026 (Poster) and ShinyConf 2025.</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+<a class="ws-case" href="blog/07-APR-2026-Forest-Plot-YAML-Quarto-Workflow.qmd">
+<div class="ws-case-steps">Design · Support</div>
+<div class="ws-case-title">Change one condition, and the same table has to be rebuilt and rechecked</div>
+<div class="ws-case-text">Config-driven repeated outputs with R, YAML, and Quarto.</div>
+<div class="ws-case-more">See the approach →</div>
+</a>
+</div>
+```
+
+Want to see the tools themselves? Browse the free templates in [WinViz Lab](winviz.html).

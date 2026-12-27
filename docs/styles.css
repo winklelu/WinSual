@@ -1,0 +1,23 @@
+/* WinSual homepage & work page components */
+.ws-steps { display: flex; align-items: stretch; gap: 0.5rem; margin: 1rem 0 0.5rem; flex-wrap: wrap; }
+.ws-step { flex: 1 1 140px; border: 1px solid #dee2e6; border-radius: 10px; padding: 0.9rem 0.8rem; background: #f8f9fa; }
+.ws-step-num { font-size: 0.8rem; font-weight: 700; color: #6c757d; }
+.ws-step-title { font-weight: 700; margin: 0.15rem 0 0.3rem; }
+.ws-step-text { font-size: 0.88rem; color: #495057; }
+.ws-arrow { align-self: center; color: #adb5bd; font-size: 1.2rem; }
+.ws-tagline { font-style: italic; color: #6c757d; margin-top: 0.75rem; }
+
+.ws-cases { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.ws-case { display: block; border: 1px solid #dee2e6; border-radius: 10px; padding: 1rem; text-decoration: none; color: inherit; transition: box-shadow .15s, border-color .15s; }
+.ws-case:hover { border-color: #adb5bd; box-shadow: 0 2px 10px rgba(0,0,0,.06); color: inherit; }
+.ws-case-steps { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: #6c757d; }
+.ws-case-title { font-weight: 700; margin: 0.35rem 0; line-height: 1.35; }
+.ws-case-text { font-size: 0.9rem; color: #495057; }
+.ws-case-more { font-size: 0.88rem; margin-top: 0.6rem; color: var(--bs-link-color, #2780e3); }
+
+.ws-trust { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 1rem; margin: 1rem 0; }
+.ws-trust strong { display: block; font-size: 1.15rem; }
+.ws-trust span { font-size: 0.88rem; color: #495057; }
+.ws-cta { margin: 0.5rem 0.5rem 0 0; }
+
+@media (max-width: 640px) { .ws-arrow { display: none; } .ws-step { flex-basis: 100%; } }

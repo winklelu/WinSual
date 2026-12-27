@@ -30,16 +30,25 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - href: Speaker.qmd
-        text: Presentations
-      - href: blog/index.qmd
-        text: Blog
+      - href: work.qmd
+        text: Work
       - href: winviz.html
         text: WinViz Lab
-      - href: my-journey.html
-        text: My Journey
+      - text: Insights
+        menu:
+          - href: blog/index.qmd
+            text: Articles
+          - href: Speaker.qmd
+            text: Talks
+      - href: about.qmd
+        text: About
+
+  page-footer:
+    center: |
+      Get in touch: <a href="mailto:winsualviz@gmail.com">winsualviz@gmail.com</a> · <a href="https://www.linkedin.com/in/winsual/">LinkedIn</a>
 
 format:
   html:
     theme: cosmo
     toc: false
+    css: styles.css
