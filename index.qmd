@@ -14,7 +14,9 @@ about:
     - icon: file-earmark-pdf
       text: Download CV
       href: "https://winklelu.github.io/WinSual/files/CV_Winkle%20Lu_Statistical%20Programmer_20261019_ForReferenceOnly.pdf"
-    - text: winsualviz@gmail.com
+    - icon: envelope
+      text: winsualviz@gmail.com
+      href: mailto:winsualviz@gmail.com
     
 ---
 

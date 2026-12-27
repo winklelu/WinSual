@@ -1,0 +1,2 @@
+# 套用到 blog/ 底下所有文章：文章結尾的共用聯絡區塊
+include-after-body: _post-footer.html
