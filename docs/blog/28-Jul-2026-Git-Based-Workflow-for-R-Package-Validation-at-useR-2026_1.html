@@ -255,14 +255,11 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
 </main> <!-- /main -->
 <!-- WinSual · WinWin 3D widget v2.1 · turns slowly in 3D (Three.js r128 from a CDN, about 150 KB gzipped); falls back to the 2D drawing -->
 <div class="rp" id="ripple-widget">
-  <div class="rp-teaser" id="rp-teaser" aria-hidden="true">嗨，我是 WinWin</div>
+  <div class="rp-teaser" id="rp-teaser" aria-hidden="true">Hi, I'm WinWin</div>
   <div class="rp-bubble" id="rp-bubble" role="dialog" aria-labelledby="rp-title" hidden="">
     <div class="rp-head">
       <h2 class="rp-title" id="rp-title" tabindex="-1"></h2>
-      <div class="rp-lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en">EN</button>
-        <button type="button" data-lang="zh">中文</button>
-      </div>
+      
       <button type="button" class="rp-close" id="rp-close" aria-label="Close">
         <svg viewbox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></svg>
       </button>
@@ -574,7 +571,7 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
       intro: "Hope you enjoy what you find here. Everything on this site is real work recorded by WinWin. For further questions, feel free to email ",
       hint: "",
       steps: [],
-      links: [["Work", "work.html"], ["WinViz Lab", "winviz.html"], ["Articles", "blog/index.html"], ["About", "about.html"]]
+      links: [["Home", ""], ["Work", "work.html"], ["WinViz Lab", "winviz.html"], ["Articles", "blog/index.html"], ["About", "about.html"]]
     },
     zh: {
       title: "嗨，我是 WinWin",
@@ -584,7 +581,7 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
       intro: "希望你會喜歡這個網頁的內容，這些都是 WinWin 實際紀錄的作品。若需要進一步詢問，歡迎 Email：",
       hint: "",
       steps: [],
-      links: [["作品", "work.html"], ["WinViz Lab", "winviz.html"], ["文章", "blog/index.html"], ["關於", "about.html"]]
+      links: [["首頁", ""], ["作品", "work.html"], ["WinViz Lab", "winviz.html"], ["文章", "blog/index.html"], ["關於", "about.html"]]
     }
   };
   var root = document.getElementById("ripple-widget");
@@ -593,7 +590,7 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
   var btn = $("rp-btn"), bubble = $("rp-bubble"), teaser = $("rp-teaser");
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
                 set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
-  var lang = "zh";  // 每次都先顯示中文；按 EN 只切換當下這次
+  var lang = "en";  // 只用英文版
   var picked = -1;
 
   function render() {
