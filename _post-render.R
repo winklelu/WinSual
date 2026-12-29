@@ -45,3 +45,20 @@ if (dir.exists("files")) {
 } else {
   cat("⚠️  files/ not found in root directory\n")
 }
+
+# --- 4. WinWin：Quarto 以外的獨立頁面也加上 WinWin ---
+# Quarto 頁面已由 _quarto.yml 的 include-after-body 加入；這裡補上 winviz、my-journey 和 images/ 裡的獨立頁
+if (file.exists("_winwin-widget.html")) {
+  widget <- paste(readLines("_winwin-widget.html", encoding = "UTF-8", warn = FALSE), collapse = "\n")
+  targets <- c("docs/winviz.html", "docs/my-journey.html",
+               list.files("docs/images", pattern = "\\.html$", full.names = TRUE))
+  for (f in targets[file.exists(targets)]) {
+    page <- paste(readLines(f, encoding = "UTF-8", warn = FALSE), collapse = "\n")
+    if (grepl('id="ripple-widget"', page, fixed = TRUE)) next
+    pos <- regexpr("</body>", page, ignore.case = TRUE)
+    if (pos < 0) next
+    page <- paste0(substr(page, 1, pos - 1), widget, "\n", substr(page, pos, nchar(page)))
+    con <- file(f, open = "w", encoding = "UTF-8"); writeLines(page, con, sep = ""); close(con)
+  }
+  cat("✅ WinWin added to standalone pages\n")
+}

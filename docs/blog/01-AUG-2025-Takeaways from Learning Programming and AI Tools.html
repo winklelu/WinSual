@@ -335,6 +335,421 @@ Maintaining a certain level of independence is essential.</p>
 </section>
 
 </main> <!-- /main -->
+<!-- WinSual · WinWin 3D widget v2.1 · turns slowly in 3D (Three.js r128 from a CDN, about 150 KB gzipped); falls back to the 2D drawing -->
+<div class="rp" id="ripple-widget">
+  <div class="rp-teaser" id="rp-teaser" aria-hidden="true">嗨，我是 WinWin</div>
+  <div class="rp-bubble" id="rp-bubble" role="dialog" aria-labelledby="rp-title" hidden="">
+    <div class="rp-head">
+      <h2 class="rp-title" id="rp-title" tabindex="-1"></h2>
+      <div class="rp-lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="zh">中文</button>
+      </div>
+      <button type="button" class="rp-close" id="rp-close" aria-label="Close">
+        <svg viewbox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></svg>
+      </button>
+    </div>
+    <p class="rp-intro" id="rp-intro"></p>
+    <p class="rp-hint" id="rp-hint"></p>
+    <div class="rp-steps" id="rp-steps"></div>
+    <p class="rp-detail" id="rp-detail" aria-live="polite"></p>
+    <div class="rp-links" id="rp-links" role="navigation" aria-label="WinSual pages"></div>
+  </div>
+  <button type="button" class="rp-btn" id="rp-btn" aria-expanded="false" aria-controls="rp-bubble" aria-label="Open WinWin, WinSual's guide">
+    <svg viewbox="0 0 220 220" width="100%" height="100%" aria-hidden="true">
+      <ellipse class="rp-wave" cx="110" cy="202" rx="70" ry="8" fill="none" stroke="#8A9A7B" stroke-width="3"></ellipse>
+      <g class="rp-char">
+        <g class="rp-staff">
+          <line x1="44" y1="46" x2="44" y2="196" stroke="#33302A" stroke-width="10" stroke-linecap="round"></line>
+          <line x1="44" y1="46" x2="44" y2="196" stroke="#5D7865" stroke-width="5" stroke-linecap="round"></line>
+        </g>
+        <g class="rp-tail">
+          <path d="M150 150 C176 136 206 146 206 168 C206 190 176 196 152 182 Z" fill="#A9461A" stroke="#33302A" stroke-width="4" stroke-linejoin="round"></path>
+          <path d="M168 145 L164 188 M182 144 L180 190 M195 151 L193 186 M156 160 L203 158 M156 173 L203 173" stroke="#7E3410" stroke-width="2.4" stroke-linecap="round"></path>
+        </g>
+        <path d="M110 40 C150 40 166 72 166 110 C166 156 152 190 110 190 C68 190 54 156 54 110 C54 72 70 40 110 40 Z" fill="#D26125" stroke="#33302A" stroke-width="4" stroke-linejoin="round"></path>
+        <ellipse cx="110" cy="158" rx="34" ry="28" fill="#F3EBDD"></ellipse>
+        <path d="M97 162 L102 178 L110 166 L118 178 L123 162" stroke="#5D7865" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M74 184 Q86 176 100 184 L104 196 Q96 191 90 197 Q84 191 78 197 Q72 191 66 196 Z" fill="#4E6656" stroke="#33302A" stroke-width="3" stroke-linejoin="round"></path>
+        <path d="M146 184 Q134 176 120 184 L116 196 Q124 191 130 197 Q136 191 142 197 Q148 191 154 196 Z" fill="#4E6656" stroke="#33302A" stroke-width="3" stroke-linejoin="round"></path>
+        <ellipse cx="162" cy="148" rx="9" ry="8" fill="#A9461A" stroke="#33302A" stroke-width="3"></ellipse>
+        <ellipse cx="48" cy="132" rx="11" ry="10" fill="#A9461A" stroke="#33302A" stroke-width="3"></ellipse>
+        <circle cx="76" cy="94" r="7" fill="#9B4414" opacity="0.3"></circle><circle cx="144" cy="94" r="7" fill="#9B4414" opacity="0.3"></circle>
+        <path d="M84 80 Q91 86 98 80 M122 80 Q129 86 136 80" stroke="#2E3329" stroke-width="3.5" fill="none" stroke-linecap="round"></path>
+        <g class="rp-glasses"><g fill="#fff" opacity="0.2"><rect x="78" y="68" width="27" height="23" rx="6"></rect><rect x="115" y="68" width="27" height="23" rx="6"></rect></g><g fill="none" stroke="#33302A" stroke-width="5.7" stroke-linejoin="round"><rect x="78" y="68" width="27" height="23" rx="6"></rect><rect x="115" y="68" width="27" height="23" rx="6"></rect></g><g fill="none" stroke="#C9A24A" stroke-width="3.5" stroke-linejoin="round"><rect x="78" y="68" width="27" height="23" rx="6"></rect><rect x="115" y="68" width="27" height="23" rx="6"></rect></g><path d="M105 72 L115 72 M105 78 Q110 75 115 78 M78 74 L59 71 M142 74 L161 71" fill="none" stroke-linecap="round" stroke="#33302A" stroke-width="5.7"></path><path d="M105 72 L115 72 M105 78 Q110 75 115 78 M78 74 L59 71 M142 74 L161 71" fill="none" stroke-linecap="round" stroke="#C9A24A" stroke-width="3.5"></path></g>
+        <path d="M70 100 C70 90 150 90 150 100 C150 104 172 106 172 120 C172 136 140 140 110 140 C80 140 48 136 48 120 C48 106 70 104 70 100 Z" fill="#4E6656" stroke="#33302A" stroke-width="4" stroke-linejoin="round"></path>
+        <g class="rp-bow"><path d="M107.6 143.3 C104.6 142.5 100.6 142.3 98.9 144.1 C97.3 145.9 97.8 149.7 100.4 150.6 C103.2 151.5 107 151.2 110.6 150.2" fill="none" stroke="#33302A" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M105.4 143.1 Q108.4 143.3 110 141.2" fill="none" stroke="#33302A" stroke-width="4.42" stroke-linecap="round" stroke-linejoin="round"></path><path d="M107.6 143.3 C104.6 142.5 100.6 142.3 98.9 144.1 C97.3 145.9 97.8 149.7 100.4 150.6 C103.2 151.5 107 151.2 110.6 150.2" fill="none" stroke="#5D7865" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M105.4 143.1 Q108.4 143.3 110 141.2" fill="none" stroke="#5D7865" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M111 150.1 C114.4 151.3 119.2 151.5 121.4 150.1 C123.4 148.7 123.5 145.1 121.3 143.9 C119.1 142.7 115.6 142.9 112.8 143.9" fill="none" stroke="#33302A" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M111 150.1 C114.4 151.3 119.2 151.5 121.4 150.1 C123.4 148.7 123.5 145.1 121.3 143.9 C119.1 142.7 115.6 142.9 112.8 143.9" fill="none" stroke="#D26125" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path></g>
+        <path d="M72 103 Q110 95 148 103" stroke="#33473A" stroke-width="3" fill="none" stroke-linecap="round"></path>
+        <ellipse cx="100" cy="110" rx="3" ry="2" fill="#33473A"></ellipse><ellipse cx="120" cy="110" rx="3" ry="2" fill="#33473A"></ellipse>
+        <circle class="rp-halo" cx="44" cy="34" r="21" fill="none" stroke="#B9A3CC" stroke-width="3"></circle>
+        <circle class="rp-orb" cx="44" cy="34" r="12" fill="#7B5A8C" stroke="#33302A" stroke-width="3"></circle>
+        <circle cx="40" cy="30" r="3.2" fill="#fff" opacity="0.55"></circle>
+      </g>
+    </svg>
+    <canvas class="rp-3d" id="rp-3d" hidden="" aria-hidden="true"></canvas>
+  </button>
+</div>
+
+<style>
+.rp{position:fixed;right:20px;top:calc(50% - 48px);z-index:1000;font-family:inherit;color:#2E3329;line-height:1.55}
+.rp *{box-sizing:border-box}
+.rp-btn{width:96px;height:96px;padding:6px;border:0;border-radius:50%;background:#EAF0E3;box-shadow:0 6px 18px rgba(51,48,42,.18);cursor:pointer;display:block;margin-left:auto}
+.rp-3d{width:100%;height:100%;display:block;border-radius:50%}
+.rp-btn.has3d svg{display:none}
+.rp-btn:focus-visible,.rp button:focus-visible,.rp a:focus-visible,.rp-title:focus-visible{outline:3px solid #7B5A8C;outline-offset:3px}
+.rp-teaser{position:absolute;right:104px;top:31px;white-space:nowrap;background:#FFFDF8;border:1px solid #E2DACB;border-radius:999px;padding:6px 14px;font-size:14px;box-shadow:0 4px 12px rgba(51,48,42,.12);opacity:0;transform:translateX(6px);transition:opacity .4s,transform .4s;pointer-events:none}
+.rp-teaser.show{opacity:1;transform:none}
+.rp-bubble{position:absolute;right:110px;top:48px;transform:translateY(-50%);width:min(360px,calc(100vw - 150px));max-height:calc(100vh - 40px);overflow:auto;background:#FFFDF8;border:1px solid #E2DACB;border-radius:18px;padding:18px 18px 16px;box-shadow:0 12px 32px rgba(51,48,42,.2)}
+.rp-bubble[hidden]{display:none}
+.rp-head{display:flex;align-items:center;gap:8px}
+.rp-title{margin:0;font-size:18px;font-weight:700;color:#4F5E47;flex:1}
+.rp-lang{display:flex;border:1px solid #D6CDBB;border-radius:999px;overflow:hidden}
+.rp-lang button{border:0;background:transparent;font:inherit;font-size:13px;padding:6px 10px;min-height:32px;cursor:pointer;color:#5B6157}
+.rp-lang button[aria-pressed=true]{background:#4F5E47;color:#fff}
+.rp-close{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#5B6157;cursor:pointer;display:grid;place-items:center}
+.rp-close:hover{background:#EEF1E8}
+.rp-intro{margin:10px 0 4px;font-size:15px}
+.rp-mail{color:#B04E1C;font-weight:600;text-decoration:underline;overflow-wrap:anywhere}
+.rp-hint:empty,.rp-steps:empty,.rp-detail:empty{display:none}
+.rp-hint{margin:0 0 8px;font-size:13px;color:#5B6157}
+.rp-steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.rp-steps button{font:inherit;font-size:14px;text-align:left;padding:10px 12px;min-height:44px;border:1px solid #D6CDBB;border-radius:12px;background:#F6F1E7;color:#2E3329;cursor:pointer}
+.rp-steps button:hover{border-color:#B04E1C}
+.rp-steps button[aria-pressed=true]{background:#4F5E47;border-color:#4F5E47;color:#fff}
+.rp-steps b{display:block;font-size:12px;color:#B04E1C;font-weight:600}
+.rp-steps button[aria-pressed=true] b{color:#F3EBDD}
+.rp-detail{margin:10px 0 0;font-size:14px;min-height:1.5em}
+.rp-detail:empty{display:none}
+.rp-links{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;padding-top:12px;border-top:1px solid #E2DACB}
+.rp-links a{color:#B04E1C;font-size:14px;font-weight:600;text-decoration:none;padding:4px 0}
+.rp-links a:hover{text-decoration:underline}
+.rp-char{animation:rp-bob 3.2s ease-in-out infinite}
+.rp-tail{transform-box:view-box;transform-origin:152px 166px;animation:rp-wag 2.6s ease-in-out infinite}
+.rp-halo{transform-box:view-box;transform-origin:44px 34px;animation:rp-glow 2.4s ease-in-out infinite}
+.rp-wave{transform-box:view-box;transform-origin:110px 202px;animation:rp-wave 3.2s ease-out infinite}
+.rp.open .rp-orb{fill:#9A74AE}
+.rp.open .rp-halo{animation-duration:1.2s}
+@keyframes rp-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes rp-wag{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+@keyframes rp-glow{0%,100%{opacity:.35;transform:scale(.9)}50%{opacity:1;transform:scale(1.12)}}
+@keyframes rp-wave{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.25)}}
+@media (max-width:600px){.rp{right:10px;top:calc(50% - 32px)}.rp-btn{width:64px;height:64px;padding:4px}.rp-bubble{position:fixed;left:16px;right:16px;top:50%;width:auto;max-height:calc(100vh - 48px)}.rp-teaser{right:72px;top:19px}}
+@media (prefers-reduced-motion:reduce){.rp *{animation:none!important;transition:none!important}.rp-halo{opacity:.8}.rp-wave{opacity:.5}}
+</style>
+
+<script>
+/* WinWin 3D core: builds the model from the 2D turnaround proportions (1 unit = 100 px of the 2D sheet). */
+(function (root) {
+  var GEO = {"prof": [[0.0, -0.75], [0.0992, -0.743], [0.1873, -0.7227], [0.2647, -0.6897], [0.3319, -0.6448], [0.3893, -0.5888], [0.4375, -0.5225], [0.477, -0.4466], [0.5081, -0.3619], [0.5316, -0.2691], [0.5477, -0.169], [0.557, -0.0624], [0.56, 0.05], [0.5566, 0.1436], [0.5463, 0.2338], [0.5288, 0.3197], [0.5037, 0.4004], [0.4709, 0.4749], [0.43, 0.5425], [0.3808, 0.6021], [0.323, 0.653], [0.2562, 0.6941], [0.1804, 0.7245], [0.095, 0.7435], [0.0, 0.75]], "hg": [[-0.024, -0.283], [-0.0357, -0.2803], [-0.0479, -0.2783], [-0.0602, -0.2773], [-0.0724, -0.2772], [-0.0839, -0.2784], [-0.0945, -0.281], [-0.1036, -0.2852], [-0.111, -0.291], [-0.116, -0.2986], [-0.1191, -0.3075], [-0.1201, -0.3171], [-0.1193, -0.3269], [-0.1164, -0.3362], [-0.1116, -0.3446], [-0.1048, -0.3514], [-0.096, -0.356], [-0.0851, -0.3588], [-0.0733, -0.3606], [-0.0609, -0.3613], [-0.048, -0.3611], [-0.0347, -0.36], [-0.0212, -0.3581], [-0.0076, -0.3554], [0.006, -0.352]], "ho": [[0.01, -0.351], [0.0233, -0.355], [0.0375, -0.358], [0.052, -0.36], [0.0665, -0.3607], [0.0804, -0.3603], [0.0933, -0.3586], [0.1046, -0.3555], [0.114, -0.351], [0.1206, -0.3448], [0.1254, -0.3371], [0.1283, -0.3284], [0.1292, -0.3193], [0.1283, -0.3102], [0.1253, -0.3018], [0.1202, -0.2945], [0.113, -0.289], [0.1042, -0.2851], [0.0944, -0.2825], [0.0838, -0.2811], [0.0727, -0.2808], [0.0614, -0.2814], [0.05, -0.2831], [0.0388, -0.2856], [0.028, -0.289]], "tip": [[-0.046, -0.281], [-0.0387, -0.2811], [-0.0319, -0.2806], [-0.0255, -0.2793], [-0.0195, -0.2773], [-0.014, -0.2745], [-0.0089, -0.2711], [-0.0042, -0.2669], [0.0, -0.262]], "w": [[-0.13, -0.47], [-0.08, -0.63], [0.0, -0.51], [0.08, -0.63], [0.13, -0.47]]};
+  var C = { body: 0xD26125, tail: 0xA9461A, paw: 0xA9461A, bill: 0x4E6656, feet: 0x4E6656, belly: 0xF3EBDD,
+            w: 0x5D7865, staff: 0x5D7865, gold: 0xC9A24A, orb: 0x7B5A8C, mint: 0x9FCFBF, ink: 0x2E3329,
+            line: 0x33302A, blush: 0x9B4414, hookG: 0x5D7865, hookO: 0xD26125, ridge: 0x33473A };
+  var DEPTH = 0.84;            // body depth / width, from the side view
+  function radiusAt(y) {       // half-width of the body at height y
+    var p = GEO.prof;
+    for (var i = 1; i < p.length; i++) {
+      if (y <= p[i][1]) { var a = p[i - 1], b = p[i], t = (y - a[1]) / ((b[1] - a[1]) || 1); return a[0] + (b[0] - a[0]) * t; }
+    }
+    return 0;
+  }
+  function frontZ(x, y, lift) { // z of the body's front surface at (x, y)
+    var r = radiusAt(y), q = r * r - x * x;
+    return (q > 0 ? Math.sqrt(q) * DEPTH : 0) + (lift || 0);
+  }
+  function build(THREE, doc) {
+    var grad = new THREE.DataTexture(new Uint8Array([120, 120, 120, 255, 200, 200, 200, 255, 255, 255, 255, 255]), 3, 1, THREE.RGBAFormat);
+    grad.minFilter = grad.magFilter = THREE.NearestFilter; grad.generateMipmaps = false; grad.needsUpdate = true;
+    function toon(color, extra) { var o = { color: color, gradientMap: grad }; for (var k in extra) o[k] = extra[k]; return new THREE.MeshToonMaterial(o); }
+    var lineMat = new THREE.MeshBasicMaterial({ color: C.line, side: THREE.BackSide });
+    var group = new THREE.Group();
+    function add(geo, mat, pos, rot, outline) {
+      var m = new THREE.Mesh(geo, mat);
+      if (pos) m.position.set(pos[0], pos[1], pos[2]);
+      if (rot) m.rotation.set(rot[0], rot[1], rot[2]);
+      if (outline) {
+        geo.computeBoundingBox(); var bb = geo.boundingBox, t = outline;
+        var o = new THREE.Mesh(geo, lineMat);
+        o.scale.set(1 + 2 * t / Math.max(bb.max.x - bb.min.x, 1e-3), 1 + 2 * t / Math.max(bb.max.y - bb.min.y, 1e-3), 1 + 2 * t / Math.max(bb.max.z - bb.min.z, 1e-3));
+        o.userData.outline = true; m.add(o);
+      }
+      group.add(m); return m;
+    }
+    function ellipsoid(sx, sy, sz, seg) { var g = new THREE.SphereGeometry(1, seg || 32, Math.round((seg || 32) * 0.75)); g.scale(sx, sy, sz); return g; }
+    function tube(points, r, color, outline) {
+      var path = new THREE.CurvePath();
+      for (var i = 1; i < points.length; i++) path.add(new THREE.LineCurve3(points[i - 1], points[i]));
+      var g = new THREE.TubeGeometry(path, Math.max(8, points.length * 4), r, 8, false);
+      var m = add(g, toon(color), null, null, 0);
+      [points[0], points[points.length - 1]].forEach(function (p) { var cap = new THREE.Mesh(new THREE.SphereGeometry(r, 10, 8), m.material); cap.position.copy(p); group.add(cap); });
+      if (outline) {
+        var o = new THREE.Mesh(new THREE.TubeGeometry(path, Math.max(8, points.length * 4), r + outline, 8, false), lineMat); o.userData.outline = true; group.add(o);
+      }
+      return m;
+    }
+    function onBody(pts, lift) { return pts.map(function (p) { return new THREE.Vector3(p[0], p[1], frontZ(p[0], p[1], lift)); }); }
+
+    // body: lathe of the front silhouette, squashed to the side-view depth
+    var prof = GEO.prof.map(function (p) { return new THREE.Vector2(Math.max(p[0], 0.0001), p[1]); });
+    var bodyGeo = new THREE.LatheGeometry(prof, 48); bodyGeo.scale(1, 1, DEPTH);
+    add(bodyGeo, toon(C.body), null, null, 0.022);
+
+    // belly patch
+    var by = -0.43, bz = frontZ(0, by) - 0.09;
+    add(ellipsoid(0.34, 0.29, 0.14), toon(C.belly), [0, by, bz], null, 0.012);
+    function bellyZ(x, y) { var q = 1 - Math.pow(x / 0.34, 2) - Math.pow((y - by) / 0.29, 2); return bz + 0.14 * Math.sqrt(Math.max(q, 0)) + 0.012; }
+    tube(GEO.w.map(function (p) { return new THREE.Vector3(p[0], p[1], bellyZ(p[0], p[1])); }), 0.024, C.w, 0);
+
+    // tail: flat paddle at the back, towards WinWin's left (it peeks out on the right in the front view)
+    var tailTex = null;
+    if (doc) {
+      var cv = doc.createElement('canvas'); cv.width = cv.height = 128; var cx = cv.getContext('2d');
+      cx.fillStyle = '#A9461A'; cx.fillRect(0, 0, 128, 128); cx.strokeStyle = '#7E3410'; cx.lineWidth = 5;
+      for (var i = 8; i < 128; i += 20) { cx.beginPath(); cx.moveTo(i, 0); cx.lineTo(i, 128); cx.stroke(); cx.beginPath(); cx.moveTo(0, i); cx.lineTo(128, i); cx.stroke(); }
+      tailTex = new THREE.CanvasTexture(cv);
+    }
+    var tailGeo = ellipsoid(0.34, 0.06, 0.28); 
+    var tail = add(tailGeo, toon(0xffffff, tailTex ? { map: tailTex } : { color: C.tail }), [0.3, -0.6, -0.5], null, 0.016);
+    tail.rotation.order = 'YXZ'; tail.rotation.set(0.42, 0.6, 0);
+
+    // feet
+    [-0.2, 0.2].forEach(function (x) {
+      add(ellipsoid(0.16, 0.05, 0.14), toon(C.feet), [x, -0.77, 0.26], [0, x * -0.8, 0], 0.014);
+    });
+
+    // eyes (closed), blush
+    [-0.19, 0.19].forEach(function (x) {
+      var eye = new THREE.Mesh(new THREE.TorusGeometry(0.065, 0.014, 8, 20, Math.PI), toon(C.ink));
+      eye.position.set(x, 0.35, frontZ(x, 0.33, 0.012)); eye.rotation.set(0, Math.atan2(x, 0.9), Math.PI); group.add(eye);
+      add(ellipsoid(0.07, 0.07, 0.015, 16), new THREE.MeshBasicMaterial({ color: C.blush, transparent: true, opacity: 0.3 }), [x * 1.75, 0.21, frontZ(x * 1.75, 0.21, 0.004)], [0, Math.atan2(x * 1.75, 0.7), 0], 0);
+    });
+
+    // gold glasses: rounded-rect frames in front of the closed eyes, a double bridge and temples
+    function rrect(w, h, r) { var s = new THREE.Shape(), x = -w / 2, y = -h / 2;
+      s.moveTo(x + r, y); s.lineTo(x + w - r, y); s.quadraticCurveTo(x + w, y, x + w, y + r); s.lineTo(x + w, y + h - r);
+      s.quadraticCurveTo(x + w, y + h, x + w - r, y + h); s.lineTo(x + r, y + h); s.quadraticCurveTo(x, y + h, x, y + h - r);
+      s.lineTo(x, y + r); s.quadraticCurveTo(x, y, x + r, y); return s; }
+    // each lens sits just off the face and is turned to follow the head's curve;
+    // the temples hug the side of the head at a constant gap and end at the ear
+    var LY = 0.355, LX = 0.185, HALF = 0.135, GAP = 0.035, TGAP = 0.026, TY = 0.41;
+    function yawAt(x, y) { var z = frontZ(x, y); return Math.atan2(x, z / (DEPTH * DEPTH)); }
+    function around(y, theta, gap) { var r = radiusAt(y); return new THREE.Vector3((r + gap) * Math.sin(theta), y, (r * DEPTH + gap) * Math.cos(theta)); }
+    [-1, 1].forEach(function (s) {
+      var cx = s * LX, psi = yawAt(cx, LY), nz = Math.cos(psi), nx = Math.sin(psi);
+      var c = new THREE.Vector3(cx + nx * GAP, LY, frontZ(cx, LY) + nz * GAP);
+      var outer = rrect(0.27, 0.23, 0.06), hole = rrect(0.225, 0.185, 0.045); outer.holes.push(hole);
+      var fg = new THREE.ExtrudeGeometry(outer, { depth: 0.012, bevelEnabled: false, curveSegments: 6 }); fg.translate(0, 0, -0.006);
+      add(fg, toon(C.gold), [c.x, c.y, c.z], [0, psi, 0], 0);
+      add(new THREE.ShapeGeometry(hole), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.18, side: THREE.DoubleSide, depthWrite: false }), [c.x, c.y, c.z], [0, psi, 0], 0);
+      // hinge on the outer top corner of the frame
+      var ax = new THREE.Vector3(Math.cos(psi), 0, -Math.sin(psi));
+      var hinge = c.clone().addScaledVector(ax, s * (HALF - 0.01)); hinge.y = TY;
+      var th0 = Math.atan2(hinge.x, hinge.z / DEPTH), th1 = s * 1.62, pts = [hinge];
+      for (var k = 1; k <= 10; k++) { var t = k / 10; pts.push(around(TY, th0 + (th1 - th0) * t, TGAP)); }
+      var curve = new THREE.CatmullRomCurve3(pts);
+      add(new THREE.TubeGeometry(curve, 40, 0.011, 8, false), toon(C.gold), null, null, 0);
+      var tipCap = new THREE.Mesh(new THREE.SphereGeometry(0.016, 10, 8), toon(C.gold)); tipCap.position.copy(pts[pts.length - 1]); group.add(tipCap);
+    });
+    function bridge(y, lift) {
+      var pts = [-0.055, -0.03, 0, 0.03, 0.055].map(function (x) { return new THREE.Vector3(x, y, frontZ(x, y) + GAP + lift); });
+      add(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 12, 0.011, 8, false), toon(C.gold), null, null, 0);
+    }
+    bridge(0.43, 0); bridge(0.375, 0.012);
+
+    // bill: wide, flat, tilted so the top shows from the front; nostrils on top
+    var bill = add(ellipsoid(0.62, 0.12, 0.34, 40), toon(C.bill), [0, 0.07, 0.66], [0.2, 0, 0], 0.02);
+    [-0.1, 0.1].forEach(function (x) {
+      var n = new THREE.Mesh(ellipsoid(0.03, 0.012, 0.02, 10), toon(C.ridge)); n.position.set(x, 0.1, 0.24); bill.add(n);
+    });
+
+    // bow tie: the two linked hooks from the WinSual logo, at the collar
+    tube(onBody(GEO.ho, 0.035), 0.016, C.hookO, 0.008);
+    tube(onBody(GEO.hg, 0.045), 0.016, C.hookG, 0.008);
+    tube(onBody(GEO.tip, 0.045), 0.012, C.hookG, 0.007);
+
+    // arms: WinWin's right hand holds the scepter (viewer's left in the front view)
+    add(ellipsoid(0.085, 0.075, 0.08, 20), toon(C.paw), [0.53, -0.33, 0.16], null, 0.014);
+    var staff = add(new THREE.CylinderGeometry(0.026, 0.026, 1.5, 12), toon(C.staff), [-0.66, -0.06, 0.2], null, 0.014);
+    var orb = add(new THREE.SphereGeometry(0.12, 24, 18), toon(C.orb, { emissive: 0x2a1438 }), [-0.66, 0.81, 0.2], null, 0.016);
+    var halo = new THREE.Mesh(new THREE.TorusGeometry(0.19, 0.014, 8, 40), new THREE.MeshBasicMaterial({ color: C.mint, transparent: true, opacity: 0.9 }));
+    halo.position.set(-0.66, 0.81, 0.2); group.add(halo);
+    // hand on top of the staff
+    add(ellipsoid(0.1, 0.09, 0.09, 20), toon(C.paw), [-0.66, -0.17, 0.22], null, 0.014);
+
+    return { group: group, halo: halo, orb: orb };
+  }
+
+  function mount(THREE, canvas, opts) {
+    opts = opts || {};
+    var reduce = root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)');
+    var renderer;
+    try { renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true }); } catch (e) { return null; }
+    renderer.setPixelRatio(Math.min(root.devicePixelRatio || 1, 2));
+    var scene = new THREE.Scene();
+    var cam = new THREE.PerspectiveCamera(opts.fov || 28, 1, 0.1, 50);
+    cam.position.set(0, 0.25, opts.distance || 4.4); cam.lookAt(0, opts.lookY != null ? opts.lookY : 0.02, 0);
+    scene.add(new THREE.AmbientLight(0xffffff, 0.62));
+    var sun = new THREE.DirectionalLight(0xffffff, 0.55); sun.position.set(-2, 3, 4); scene.add(sun);
+    var model = build(THREE, root.document);
+    var pivot = new THREE.Group(); pivot.add(model.group); scene.add(pivot);
+    var wave = new THREE.Mesh(new THREE.RingGeometry(0.6, 0.64, 48), new THREE.MeshBasicMaterial({ color: 0x8A9A7B, transparent: true, opacity: 0.5, side: THREE.DoubleSide }));
+    wave.rotation.x = -Math.PI / 2; wave.position.y = -0.83; scene.add(wave);
+    var base = opts.startAngle || 0, angle = base, phase = 0, swing = (opts.swingDeg || 35) * Math.PI / 180, swingSpeed = (Math.PI * 2) / (opts.swingSeconds || 8), dragging = false, lastX = 0, moved = 0, idleUntil = 0, raf = 0, visible = true, paused = false;
+    function size() { var w = canvas.clientWidth || 160, h = canvas.clientHeight || 180; renderer.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); }
+    size();
+    var t0 = performance.now(), last = t0;
+    function frame(now) {
+      raf = 0; var dt = Math.min((now - last) / 1000, 0.1); last = now;
+      var still = reduce && reduce.matches;
+      if (!still && !dragging && !paused && now > idleUntil) phase += dt * swingSpeed;
+      angle = base + swing * Math.sin(phase);
+      pivot.rotation.y = angle;
+      model.group.position.y = still ? 0 : Math.sin((now - t0) / 600) * 0.025;
+      var pulse = still ? 1 : 1 + Math.sin((now - t0) / 380) * 0.08;
+      model.halo.scale.set(pulse, pulse, pulse);
+      var hw = new THREE.Vector3(); model.halo.getWorldPosition(hw); model.halo.lookAt(cam.position.x, hw.y, cam.position.z);
+      var k = still ? 0.5 : ((now - t0) / 3200) % 1; wave.scale.set(0.7 + k * 0.6, 0.7 + k * 0.6, 1); wave.material.opacity = still ? 0.4 : 0.55 * (1 - k);
+      renderer.render(scene, cam);
+      if (visible && (!still || dragging)) raf = root.requestAnimationFrame(frame);
+    }
+    function kick() { if (!raf && visible) raf = root.requestAnimationFrame(frame); }
+    canvas.style.touchAction = 'pan-y';
+    canvas.addEventListener('pointerdown', function (e) { dragging = true; lastX = e.clientX; moved = 0; try { canvas.setPointerCapture(e.pointerId); } catch (x) {} kick(); });
+    canvas.addEventListener('pointermove', function (e) { if (!dragging) return; var dx = e.clientX - lastX; lastX = e.clientX; moved += Math.abs(dx); base += dx * 0.012; kick(); });
+    function up() { if (!dragging) return; dragging = false; idleUntil = performance.now() + 2500; kick(); }
+    canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
+    canvas.addEventListener('click', function (e) { if (moved > 6) { e.preventDefault(); e.stopPropagation(); } }, true);
+    if (root.IntersectionObserver) new IntersectionObserver(function (es) { visible = es[0].isIntersecting; kick(); }).observe(canvas);
+    if (reduce && reduce.addEventListener) reduce.addEventListener('change', kick);
+    if (root.ResizeObserver) new ResizeObserver(function () { size(); kick(); }).observe(canvas);
+    kick();
+    return { setAngle: function (a) { base = a; phase = 0; idleUntil = performance.now() + 4000; kick(); }, pause: function (p) { paused = !!p; kick(); }, wasDrag: function () { return moved > 6; } };
+  }
+
+  var waiting = null;
+  function loadThree(cb) {
+    if (root.THREE) return cb(root.THREE);
+    if (waiting) { waiting.push(cb); return; }
+    waiting = [cb];
+    function done(T) { var q = waiting; waiting = null; q.forEach(function (f) { f(T); }); }
+    var urls = ['https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js', 'https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js'];
+    (function next(i) {
+      if (i >= urls.length) return done(null);
+      var s = root.document.createElement('script'); s.src = urls[i]; s.async = true;
+      s.onload = function () { done(root.THREE || null); }; s.onerror = function () { next(i + 1); };
+      root.document.head.appendChild(s);
+    })(0);
+  }
+  root.WinWin3D = { build: build, mount: mount, loadThree: loadThree, radiusAt: radiusAt, frontZ: frontZ };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>
+(function () {
+  // Where the site lives. On GitHub Pages this is the repo name; use "/" for a custom domain.
+  var BASE = "/WinSual/";
+  var EMAIL = "winsualviz@gmail.com";
+  var TEXT = {
+    en: {
+      title: "Hi, I'm WinWin",
+      teaser: "Hi, I'm WinWin",
+      open: "Open WinWin, WinSual's guide",
+      close: "Close",
+      intro: "Hope you enjoy what you find here. Everything on this site is real work recorded by WinWin. For further questions, feel free to email ",
+      hint: "",
+      steps: [],
+      links: [["Work", "work.html"], ["WinViz Lab", "winviz.html"], ["Articles", "blog/index.html"], ["About", "about.html"]]
+    },
+    zh: {
+      title: "嗨，我是 WinWin",
+      teaser: "嗨，我是 WinWin",
+      open: "打開 WinSual 的嚮導 WinWin",
+      close: "關閉",
+      intro: "希望你會喜歡這個網頁的內容，這些都是 WinWin 實際紀錄的作品。若需要進一步詢問，歡迎 Email：",
+      hint: "",
+      steps: [],
+      links: [["作品", "work.html"], ["WinViz Lab", "winviz.html"], ["文章", "blog/index.html"], ["關於", "about.html"]]
+    }
+  };
+  var root = document.getElementById("ripple-widget");
+  if (!root) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var btn = $("rp-btn"), bubble = $("rp-bubble"), teaser = $("rp-teaser");
+  var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+                set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+  var lang = "zh";  // 每次都先顯示中文；按 EN 只切換當下這次
+  var picked = -1;
+
+  function render() {
+    var t = TEXT[lang];
+    $("rp-title").textContent = t.title;
+    teaser.textContent = t.teaser;
+    $("rp-intro").textContent = t.intro;
+    var mail = document.createElement("a");
+    mail.href = "mailto:" + EMAIL; mail.textContent = EMAIL; mail.className = "rp-mail";
+    $("rp-intro").appendChild(mail);
+    if (lang === "en") $("rp-intro").appendChild(document.createTextNode("."));
+    $("rp-hint").textContent = t.hint;
+    btn.setAttribute("aria-label", t.open);
+    $("rp-close").setAttribute("aria-label", t.close);
+    root.querySelectorAll(".rp-lang button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b.dataset.lang === lang));
+    });
+    var steps = $("rp-steps");
+    steps.textContent = "";
+    t.steps.forEach(function (s, i) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(i === picked));
+      var n = document.createElement("b");
+      n.textContent = String(i + 1);
+      b.appendChild(n);
+      b.appendChild(document.createTextNode(s[0]));
+      b.addEventListener("click", function () { picked = picked === i ? -1 : i; render(); steps.children[i].focus(); });
+      steps.appendChild(b);
+    });
+    $("rp-detail").textContent = picked >= 0 ? t.steps[picked][1] : "";
+    var links = $("rp-links");
+    links.textContent = "";
+    t.links.forEach(function (l) {
+      var a = document.createElement("a");
+      a.href = BASE + l[1];
+      a.textContent = l[0];
+      links.appendChild(a);
+    });
+  }
+
+  function setOpen(open) {
+    bubble.hidden = !open;
+    root.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", String(open));
+    teaser.classList.remove("show");
+    if (open) { $("rp-title").focus(); store.set("ripple-seen", "1"); }
+  }
+
+  btn.addEventListener("click", function () { setOpen(bubble.hidden); });
+  $("rp-close").addEventListener("click", function () { setOpen(false); btn.focus(); });
+  root.querySelectorAll(".rp-lang button").forEach(function (b) {
+    b.addEventListener("click", function () { lang = b.dataset.lang; render(); });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && !bubble.hidden) { setOpen(false); btn.focus(); }
+  });
+  document.addEventListener("click", function (e) {
+    if (!bubble.hidden && e.composedPath().indexOf(root) < 0) setOpen(false);
+  });
+
+  render();
+  var cv = $("rp-3d");
+  if (window.WinWin3D) window.WinWin3D.loadThree(function (THREE) {
+    if (!THREE) return;
+    cv.hidden = false;
+    if (window.WinWin3D.mount(THREE, cv, { distance: 5.6, lookY: 0.12, swingDeg: 35, swingSeconds: 8 })) btn.classList.add("has3d"); else cv.hidden = true;
+  });
+  if (!store.get("ripple-seen")) {
+    setTimeout(function () { if (bubble.hidden) teaser.classList.add("show"); }, 1500);
+    setTimeout(function () { teaser.classList.remove("show"); }, 7500);
+  }
+})();
+</script>
 <div class="post-footer-contact" style="max-width: 750px; margin: 2.5rem auto 2rem; padding: 1.25rem 1.5rem; border-top: 3px solid #647D6B; background: #F4F5F2; border-radius: 0 0 10px 10px; font-size: 0.95rem; color: #2F3A33;">
   <p style="margin-bottom: 0.5rem;"><strong>Thanks for reading!</strong> If this was useful, or you'd like to talk about clinical data workflows, let's connect.</p>
   <p style="margin-bottom: 0;">

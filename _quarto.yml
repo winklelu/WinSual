@@ -54,3 +54,4 @@ format:
     theme: [cosmo, brand.scss]
     toc: false
     css: styles.css
+    include-after-body: _winwin-widget.html
