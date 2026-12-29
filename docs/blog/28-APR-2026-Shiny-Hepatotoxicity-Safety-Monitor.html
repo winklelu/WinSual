@@ -353,6 +353,13 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
         <svg viewbox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"></path></svg>
       </button>
     </div>
+    <p class="rp-tip" id="rp-tip"></p>
+    <div class="rp-list" id="rp-list"></div>
+    <div class="rp-search" role="search">
+      <label class="rp-sr" for="rp-q">Search articles and tools</label>
+      <input type="search" id="rp-q" placeholder="Search articles &amp; tools (e.g. SDTM, forest plot)" autocomplete="off">
+      <div class="rp-results" id="rp-results" aria-live="polite"></div>
+    </div>
     <p class="rp-intro" id="rp-intro"></p>
     <p class="rp-hint" id="rp-hint"></p>
     <div class="rp-steps" id="rp-steps"></div>
@@ -403,6 +410,7 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
 .rp-btn:focus-visible,.rp button:focus-visible,.rp a:focus-visible,.rp-title:focus-visible{outline:3px solid #7B5A8C;outline-offset:3px}
 .rp-teaser{position:absolute;right:104px;top:31px;white-space:nowrap;background:#FFFDF8;border:1px solid #E2DACB;border-radius:999px;padding:6px 14px;font-size:14px;box-shadow:0 4px 12px rgba(51,48,42,.12);opacity:0;transform:translateX(6px);transition:opacity .4s,transform .4s;pointer-events:none}
 .rp-teaser.show{opacity:1;transform:none}
+.rp-teaser{max-width:min(420px,calc(100vw - 140px));overflow:hidden;text-overflow:ellipsis}
 .rp-bubble{position:absolute;right:110px;top:48px;transform:translateY(-50%);width:min(360px,calc(100vw - 150px));max-height:calc(100vh - 40px);overflow:auto;background:#FFFDF8;border:1px solid #E2DACB;border-radius:18px;padding:18px 18px 16px;box-shadow:0 12px 32px rgba(51,48,42,.2)}
 .rp-bubble[hidden]{display:none}
 .rp-head{display:flex;align-items:center;gap:8px}
@@ -412,7 +420,21 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
 .rp-lang button[aria-pressed=true]{background:#4F5E47;color:#fff}
 .rp-close{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#5B6157;cursor:pointer;display:grid;place-items:center}
 .rp-close:hover{background:#EEF1E8}
-.rp-intro{margin:10px 0 4px;font-size:15px}
+.rp-intro{margin:10px 0 4px;font-size:14px;color:#4A4F45}
+.rp-tip{margin:10px 0 6px;font-size:15px}
+.rp-tip:empty,.rp-list:empty,.rp-results:empty{display:none}
+.rp-list{margin:4px 0 8px;padding:10px 12px;background:#F6F1E7;border-radius:12px}
+.rp-list h3{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#7A6E5A}
+.rp-list a,.rp-results a{display:block;color:#2E3329;font-size:14px;line-height:1.35;text-decoration:none;padding:5px 0}
+.rp-list a:hover,.rp-results a:hover{color:#B04E1C}
+.rp-list small,.rp-results small{display:block;font-size:12px;color:#7A6E5A}
+.rp-new{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:#D26125;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+.rp-search{margin:8px 0 4px}
+.rp-search input{width:100%;font:inherit;font-size:14px;padding:9px 12px;border:1px solid #D6CDBB;border-radius:10px;background:#fff;color:#2E3329}
+.rp-search input:focus{outline:2px solid #5D7865;outline-offset:1px;border-color:#5D7865}
+.rp-results{margin-top:6px;max-height:220px;overflow:auto}
+.rp-results p{margin:4px 0;font-size:13px;color:#5B6157}
+.rp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .rp-mail{color:#B04E1C;font-weight:600;text-decoration:underline;overflow-wrap:anywhere}
 .rp-hint:empty,.rp-steps:empty,.rp-detail:empty{display:none}
 .rp-hint{margin:0 0 8px;font-size:13px;color:#5B6157}
@@ -739,6 +761,118 @@ gtag('config', 'G-3SYN2DR111', { 'anonymize_ip': true});
   });
   document.addEventListener("click", function (e) {
     if (!bubble.hidden && e.composedPath().indexOf(root) < 0) setOpen(false);
+  });
+
+
+  // ---------- WinWin guide: page tips, related / latest articles, site search ----------
+  var NEW_DAYS = 30;  // 發布 30 天內的文章算「新文章」
+  var path = decodeURIComponent(location.pathname);
+  var rel = path.indexOf(BASE) === 0 ? path.slice(BASE.length) : path.replace(/^\//, "");
+  var page = rel === "" || rel === "index.html" ? "home"
+    : rel === "blog/" || rel === "blog/index.html" ? "articles"
+    : rel.indexOf("blog/") === 0 ? "post"
+    : rel.indexOf("images/") === 0 ? "report"
+    : rel.replace(/\.html$/, "");
+  var TIPS = {
+    home: "New here? WinSual's approach has four steps: Design the workflow, Clarify the data, Show what matters, Support the decision.",
+    work: "Each case starts from a real workflow problem. Pick the one that sounds like your team.",
+    winviz: "Free R tools grouped by stage: Raw Data, SDTM, ADaM and TLF. Use the filters at the top, or search below.",
+    articles: "Filter articles with the categories on the right, or search below.",
+    post: "Thanks for reading! Here are some related articles.",
+    about: "Want the longer story? My Journey shows 13+ years of clinical programming, one season at a time.",
+    "my-journey": "Each flower is one step of the journey. Tap an insect to read its story.",
+    Speaker: "Talks and posters from useR!, R/Pharma, ShinyConf and PharmaSUG. Search below to find the related articles.",
+    report: "This sample report uses simulated data. The article that explains it is in Articles."
+  };
+  var tipEl = $("rp-tip"), listEl = $("rp-list"), qEl = $("rp-q"), resEl = $("rp-results");
+  tipEl.textContent = TIPS[page] || "";
+  if (page === "about") {
+    var mj = document.createElement("a"); mj.href = BASE + "my-journey.html"; mj.textContent = " Open My Journey →"; mj.className = "rp-mail";
+    tipEl.appendChild(mj);
+  }
+
+  var index = null, pages = null;
+  function getJSON(url, cb) {
+    if (!window.fetch) return cb(null);
+    fetch(url, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(cb, function () { cb(null); });
+  }
+  function daysAgo(d) { return (Date.now() - new Date(d + "T00:00:00").getTime()) / 864e5; }
+  function item(parent, href, title, note, isNew) {
+    var a = document.createElement("a"); a.href = href;
+    if (isNew) { var n = document.createElement("span"); n.className = "rp-new"; n.textContent = "NEW"; a.appendChild(n); }
+    a.appendChild(document.createTextNode(title));
+    if (note) { var sm = document.createElement("small"); sm.textContent = note; a.appendChild(sm); }
+    parent.appendChild(a);
+  }
+  function showList(heading, items) {
+    listEl.textContent = "";
+    if (!items.length) return;
+    var h = document.createElement("h3"); h.textContent = heading; listEl.appendChild(h);
+    items.forEach(function (p) { item(listEl, BASE + p.href, p.title, p.date, daysAgo(p.date) <= NEW_DAYS); });
+  }
+  function fillList() {
+    if (!index) return;
+    var posts = index.posts;
+    if (page === "post") {
+      var me = null;
+      posts.forEach(function (p) { if (rel === p.href) me = p; });
+      if (me) {
+        var mine = me.categories.filter(function (c) { return ["R", "Clinical Trials"].indexOf(c) < 0; });
+        var scored = posts.filter(function (p) { return p !== me; }).map(function (p) {
+          var k = 0; p.categories.forEach(function (c) { if (mine.indexOf(c) >= 0) k++; });
+          return { p: p, k: k };
+        }).filter(function (x) { return x.k > 0; }).sort(function (a, b) { return b.k - a.k || (a.p.date < b.p.date ? 1 : -1); });
+        showList("Related articles", scored.slice(0, 3).map(function (x) { return x.p; }));
+        return;
+      }
+    }
+    showList("Latest article", posts.slice(0, 1));
+  }
+  function newestIsNew() { return index && index.posts.length && daysAgo(index.posts[0].date) <= NEW_DAYS; }
+
+  // 搜尋：文章與頁面用 Quarto 的 search.json，WinViz 工具用 winwin-index.json
+  function words(s) { return (s || "").toLowerCase().split(/[^a-z0-9\u4e00-\u9fff]+/).filter(function (w) { return w.length > 1 || /[\u4e00-\u9fff]/.test(w); }); }
+  function search(q) {
+    var terms = words(q);
+    resEl.textContent = "";
+    if (!terms.length) return;
+    var hits = {};
+    (pages || []).forEach(function (r) {
+      var href = r.href.split("#")[0]; if (href === "blog/index.html") return;
+      var title = (r.title || "").toLowerCase(), body = (r.section + " " + r.text).toLowerCase(), sc = 0;
+      terms.forEach(function (t) { if (title.indexOf(t) >= 0) sc += 5; if (body.indexOf(t) >= 0) sc += 1; });
+      if (!sc) return;
+      if (!hits[href] || hits[href].sc < sc) hits[href] = { sc: sc, title: r.title.split(" – ")[0], href: BASE + href, note: href.indexOf("blog/") === 0 ? "Article" : "Page" };
+      else hits[href].sc += 0.5;
+    });
+    ((index && index.tools) || []).forEach(function (t, i) {
+      var title = t.title.toLowerCase(), body = (t.desc + " " + t.keywords.join(" ") + " " + t.stage).toLowerCase(), sc = 0;
+      terms.forEach(function (w) { if (title.indexOf(w) >= 0) sc += 5; if (body.indexOf(w) >= 0) sc += 1; });
+      if (sc) hits["tool" + i] = { sc: sc, title: t.title, href: BASE + "winviz.html", note: "WinViz Lab · " + t.stage.toUpperCase() };
+    });
+    var list = Object.keys(hits).map(function (k) { return hits[k]; }).sort(function (a, b) { return b.sc - a.sc; }).slice(0, 6);
+    if (!list.length) { var p = document.createElement("p"); p.textContent = "No match yet. Try another word, or email WinSual."; resEl.appendChild(p); return; }
+    list.forEach(function (h) { item(resEl, h.href, h.title, h.note, false); });
+  }
+  var timer = 0;
+  qEl.addEventListener("input", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      if (!pages) getJSON(BASE + "search.json", function (d) { pages = d || []; search(qEl.value); });
+      else search(qEl.value);
+    }, 200);
+  });
+
+  getJSON(BASE + "winwin-index.json", function (d) {
+    index = d; fillList();
+    // 有新文章時，提示泡泡改成新文章（每篇只提示一次）
+    if (newestIsNew() && store.get("winwin-new-seen") !== index.posts[0].href && page !== "post") {
+      teaser.textContent = "New: " + index.posts[0].title;
+      setTimeout(function () { if (bubble.hidden) teaser.classList.add("show"); }, 2000);
+      setTimeout(function () { teaser.classList.remove("show"); }, 9000);
+      btn.addEventListener("click", function () { store.set("winwin-new-seen", index.posts[0].href); }, { once: true });
+    }
   });
 
   render();

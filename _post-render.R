@@ -62,3 +62,9 @@ if (file.exists("_winwin-widget.html")) {
   }
   cat("✅ WinWin added to standalone pages\n")
 }
+
+# --- 5. WinWin 索引：相關文章、新文章、站內搜尋用 ---
+if (file.exists("_winwin_index.py")) {
+  status <- system2("python3", "_winwin_index.py")
+  if (!identical(status, 0L)) cat("⚠️  _winwin_index.py failed; WinWin search will only use search.json\n")
+}

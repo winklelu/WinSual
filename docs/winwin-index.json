@@ -1,0 +1,644 @@
+{
+ "generated": "2026-12-30",
+ "posts": [
+  {
+   "title": "Upstream Detection of CDISC Compliance Issues",
+   "href": "blog/16-Oct-2026-Upstream-Detection-of-CDISC-Compliance-Issues.html",
+   "date": "2026-10-16",
+   "categories": [
+    "R",
+    "LLM",
+    "CDISC",
+    "SDTM",
+    "Clinical Trials",
+    "R/Pharma 2026",
+    "Automation & Reproducible Workflows",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "From SAS to tidyverse: SDTM & ADaM Code Scenarios in WinViz Lab",
+   "href": "blog/08-Sep-2026-SDTM-ADaM-SAS-to-R-tidyverse-WinViz-Lab.html",
+   "date": "2026-09-08",
+   "categories": [
+    "R",
+    "SAS",
+    "SDTM",
+    "ADaM",
+    "CDISC",
+    "Clinical Trials",
+    "tidyverse",
+    "Open Source",
+    "Automation & Reproducible Workflows",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "Two Children, Two Career Lessons",
+   "href": "blog/11-Aug-2026-Two-Children-Two-Career-Lessons.html",
+   "date": "2026-08-11",
+   "categories": [
+    "Career",
+    "Leadership",
+    "Open Source",
+    "R",
+    "Clinical Trials",
+    "NEJM",
+    "Quality Leadership & Industry Practice"
+   ]
+  },
+  {
+   "title": "Quarto and AI for Reproducible Documents: Notes from useR! 2026",
+   "href": "blog/04-Aug-2026-Quarto-and-AI-for-Reproducible-Reports-at-useR-2026.html",
+   "date": "2026-08-04",
+   "categories": [
+    "Quarto",
+    "R",
+    "LLM",
+    "ellmer",
+    "useR2026",
+    "Reproducibility",
+    "Clinical Trials",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "Git-Based Workflow for R Package Validation: Notes from useR! 2026",
+   "href": "blog/28-Jul-2026-Git-Based-Workflow-for-R-Package-Validation-at-useR-2026_1.html",
+   "date": "2026-07-28",
+   "categories": [
+    "Git",
+    "R",
+    "useR2026",
+    "Validation",
+    "Clinical Trials",
+    "CDISC",
+    "Reproducibility",
+    "Automation & Reproducible Workflows",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "useR! 2026 Notes: Reusing ‘ggplot2’ code: how to design better plot helper functions",
+   "href": "blog/21-Jul-2026-ggplot2-helpers-notes at useR 2026.html",
+   "date": "2026-07-21",
+   "categories": [
+    "ggplot2",
+    "R",
+    "useR2026",
+    "data-visualization",
+    "function-design",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "From NBA Shot Selection to F1 Pit Strategy: Analyzing Sports Data with R",
+   "href": "blog/17-Jul-2026-Analyzing Sports Data with R at useR 2026.html",
+   "date": "2026-07-17",
+   "categories": [
+    "R",
+    "Sports Analytics",
+    "Data Visualization",
+    "useR2026",
+    "Clinical Trials",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "“You Need a Placebo Comparison” — Building an External Control Arm from EMR Data",
+   "href": "blog/adamct-2014-09-26.html",
+   "date": "2026-07-12",
+   "categories": [
+    "RWE",
+    "Real World Data",
+    "Clinical Programming",
+    "CDISC",
+    "External Control Arm",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "Patient Timeline Visualization: Presenting Individual and Population-Level Clinical Trial Journeys with R and D3.js",
+   "href": "blog/useR-Poster-JUL-2026-Patient-Timeline-Visualization.html",
+   "date": "2026-07-08",
+   "categories": [
+    "R",
+    "D3.js",
+    "Clinical Trials",
+    "Data Visualization",
+    "Patient Timeline",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Reproducible Clinical Data Review: A Modular R and Quarto Workflow for Transparent Reporting",
+   "href": "blog/useR-Lightning-Talk-JUL-2026-Reproducible-Clinical-Data-Review.html",
+   "date": "2026-07-07",
+   "categories": [
+    "R",
+    "YAML",
+    "Quarto",
+    "Clinical Trials",
+    "CDISC",
+    "Reproducibility",
+    "Automation & Reproducible Workflows",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Git in the Age of AI — A Statistical Programmer’s Perspective",
+   "href": "blog/02-JUN-2026-Git-Version-Control-Clinical-Perspective_1.html",
+   "date": "2026-06-02",
+   "categories": [
+    "Git",
+    "Clinical Trial",
+    "Statistical Programming",
+    "Version Control",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "Clinical Data Viewer: An Open-Source Shiny Tool for Multi-Domain CRF Review",
+   "href": "blog/29-APR-2026-Clinical-Data-Viewer-ShinyConf2025.html",
+   "date": "2026-04-29",
+   "categories": [
+    "R",
+    "Shiny",
+    "Plotly",
+    "Clinical Trials",
+    "Data Review",
+    "Open Source",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "R + Shiny + Plotly: Interactive Visualization for Clinical Safety Data Review",
+   "href": "blog/28-APR-2026-Shiny-Hepatotoxicity-Safety-Monitor.html",
+   "date": "2026-04-28",
+   "categories": [
+    "R",
+    "Shiny",
+    "Plotly",
+    "Clinical Trials",
+    "Safety",
+    "Data Visualization",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Career as a Git Repository: Tracking Every Choice You Make",
+   "href": "blog/21-APR-2026-Career-Git-Repository.html",
+   "date": "2026-04-21",
+   "categories": [
+    "Career",
+    "Personal Growth",
+    "Open Source",
+    "Quality Leadership & Industry Practice"
+   ]
+  },
+  {
+   "title": "Running Local LLM in Clinical Trial Workflows: From Setup to Real-World Experience",
+   "href": "blog/14-APR-2026-Local-LLM-Clinical-Trial-Workflow.html",
+   "date": "2026-04-14",
+   "categories": [
+    "R",
+    "LLM",
+    "CDISC",
+    "Clinical Trial",
+    "Open Source",
+    "Automation & Reproducible Workflows",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "R + YAML + Quarto: A Reproducible Workflow for Repeated Clinical Outputs",
+   "href": "blog/07-APR-2026-Forest-Plot-YAML-Quarto-Workflow.html",
+   "date": "2026-04-07",
+   "categories": [
+    "R",
+    "YAML",
+    "Quarto",
+    "Clinical Trials",
+    "Forest Plot",
+    "Reproducibility",
+    "Automation & Reproducible Workflows",
+    "Data Review & Visualization",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "5 R Tips for Efficient Clinical Data Visualization",
+   "href": "blog/30-MAR-2026-R-Tips-Clinical-Data-Visualization.html",
+   "date": "2026-03-30",
+   "categories": [
+    "R",
+    "ggplot2",
+    "Clinical Trials",
+    "Data Visualization",
+    "tidyverse",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "A Statistical Programmer’s Confession: RECIST 1.1 Is Not Just Numbers",
+   "href": "blog/24-MAR-2026-RECIST-Clinical-Visualization.html",
+   "date": "2026-03-24",
+   "categories": [
+    "R",
+    "Clinical Trials",
+    "Data Visualization",
+    "RECIST",
+    "Oncology",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "From XPT to Define-XML v2.1: A Hands-On Walkthrough with R",
+   "href": "blog/17-MAR-2026 -define-xml-v21-walkthrough.html",
+   "date": "2026-03-17",
+   "categories": [
+    "R",
+    "CDISC",
+    "Define-XML",
+    "Clinical Data",
+    "xml2",
+    "Clinical Programming & Regulatory Delivery"
+   ]
+  },
+  {
+   "title": "WBC 2026: the Chart Every Taiwan Fan Was Watching",
+   "href": "blog/09-MAR-2026-WBC2026-Advancement-Chart-with-R.html",
+   "date": "2026-03-09",
+   "categories": [
+    "R",
+    "ggplot2",
+    "Data Visualization",
+    "Sports",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Patient Timeline Visualization: Bringing Clinical Data to Life with R and D3.js",
+   "href": "blog/03-MAR-2026-Patient-Timeline-Visualization- Bringing-Clinical-Data-to-Life-with-R-and-D3.html",
+   "date": "2026-03-04",
+   "categories": [
+    "R",
+    "D3.js",
+    "Clinical Trials",
+    "Data Visualization",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "New MacBook, New Setup — Rebuilding My Dev Environment and Relaunching My Website",
+   "href": "blog/25-FEB-2026-New-MacBook-Setup-and-WinSual-Relaunch.html",
+   "date": "2026-02-25",
+   "categories": [
+    "Git",
+    "Quarto",
+    "GitHub",
+    "Setup",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "Two Simple Ways to Fill Dummy Data into the Right Rows",
+   "href": "blog/12-Nov-2025-Two Simple Ways to Fill Dummy Data into the Right Rows.html",
+   "date": "2025-11-12",
+   "categories": [
+    "R",
+    "Tidyverse",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "A Journey into Data Visualization: From ggplot2 Techniques to Visual Design",
+   "href": "blog/15-OCT-2025-A Journey into Data Visualization - From ggplot2 Techniques to Visual Design.html",
+   "date": "2025-10-15",
+   "categories": [
+    "R",
+    "ggplot2",
+    "Visualization",
+    "Learning",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Colors Matter: Exploring cols4all for Better Data Visualization",
+   "href": "blog/13-Sep-2025-Exploring cols4all for Better Data Visualization.html",
+   "date": "2025-09-13",
+   "categories": [
+    "R",
+    "ggplot2",
+    "Data Visualization",
+    "Colors",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Takeaways from Learning Programming and AI Tools - Part 1",
+   "href": "blog/01-AUG-2025-Takeaways from Learning Programming and AI Tools.html",
+   "date": "2025-07-30",
+   "categories": [
+    "Programming",
+    "AI",
+    "Learning",
+    "Quality Leadership & Industry Practice"
+   ]
+  },
+  {
+   "title": "Lesser-known but crucial role - Statistical Programmer",
+   "href": "blog/06-JUL-2025-Statistical Programmer.html",
+   "date": "2025-07-06",
+   "categories": [
+    "Statistical Programmer",
+    "Career",
+    "Quality Leadership & Industry Practice"
+   ]
+  },
+  {
+   "title": "Plot-Table Highlighting in Shiny",
+   "href": "blog/04-MAY-2025-Plot-Table Highlighting in Shiny.html",
+   "date": "2025-05-04",
+   "categories": [
+    "R",
+    "DT",
+    "Shiny",
+    "plotly",
+    "Data Review & Visualization"
+   ]
+  },
+  {
+   "title": "Collaborating with ChatGPT in Coding",
+   "href": "blog/05-APR-2025-Collaborating with ChatGPT.html",
+   "date": "2025-04-05",
+   "categories": [
+    "AI",
+    "ChatGPT",
+    "Programming",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "🧧 Happy Lunar New Year! Let’s Code the Zodiac in R 🐍",
+   "href": "blog/01-FEB-2025-Lets Code the Zodiac in R.html",
+   "date": "2025-02-01",
+   "categories": [
+    "R",
+    "hash",
+    "Zodiac",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "Generate Dynamic Text Results with glue and lapply in R",
+   "href": "blog/02-JAN-2025-Generate Dynamic Text Results with glue.html",
+   "date": "2025-01-02",
+   "categories": [
+    "R",
+    "Tidyverse",
+    "glue",
+    "Automation & Reproducible Workflows"
+   ]
+  },
+  {
+   "title": "Efficiently Apply the Same Function to Multiple Datasets in R",
+   "href": "blog/23-JUN-2024-lapply_gsub.html",
+   "date": "2024-06-23",
+   "categories": [
+    "R",
+    "lapply",
+    "gsub",
+    "Automation & Reproducible Workflows"
+   ]
+  }
+ ],
+ "tools": [
+  {
+   "title": "Upstream Detection of CDISC Compliance Issues",
+   "desc": "Checking raw CRF data against CDISC and P21 rules before SDTM is built, with a local LLM and human review. Presented at R/Pharma 2026 APAC.",
+   "stage": "raw",
+   "keywords": [
+    "Article",
+    "Local LLM",
+    "CDISC"
+   ]
+  },
+  {
+   "title": "Raw/EDC Reading & Domain Split/Assembly",
+   "desc": "Turning raw/EDC data into standardized SDTM domains — splitting one source into two domains, assembling one domain from several raw sources, batch-copying, and integrating external vendor data.",
+   "stage": "sdtm",
+   "keywords": [
+    "pivot_longer()",
+    "bind_rows()",
+    "left_join()"
+   ]
+  },
+  {
+   "title": "Trial Design Domains",
+   "desc": "Importing hand-maintained Trial Design domains (TA, TE, TI, TV, TS) from a specification workbook — one sheet per domain, with no raw/EDC source involved at all.",
+   "stage": "sdtm",
+   "keywords": [
+    "purrr::map()",
+    "read_excel()"
+   ]
+  },
+  {
+   "title": "Date, Time & Epoch Derivation",
+   "desc": "Formatting raw dates as ISO 8601, deriving study day under CDISC's no-day-0 convention, determining EPOCH from element periods, and scanning across domains for the last known contact date.",
+   "stage": "sdtm",
+   "keywords": [
+    "lubridate",
+    "if_else()",
+    "pivot_longer(matches())"
+   ]
+  },
+  {
+   "title": "Controlled Terminology & Code Mapping",
+   "desc": "Remapping raw EDC text onto CDISC Controlled Terminology, deriving reference-range indicators, passing through dictionary-coded fields, and looking up standardized values via format tables.",
+   "stage": "sdtm",
+   "keywords": [
+    "case_when()",
+    "str_detect()",
+    "left_join()"
+   ]
+  },
+  {
+   "title": "Sequence Numbers, RELREC & Identifiers",
+   "desc": "Assigning --SEQ, building RELREC by resolving a free-text cross-reference into real sequence numbers, and expanding multi-select CRF fields via wildcard column selection.",
+   "stage": "sdtm",
+   "keywords": [
+    "row_number()",
+    "separate_rows()",
+    "pivot_longer(starts_with())"
+   ]
+  },
+  {
+   "title": "SUPPQUAL Construction",
+   "desc": "Building SUPPQUAL by transposing CRF fields and unioning them with derived flags, or by stacking QNAM/QVAL pairs pulled from several different raw domains at once.",
+   "stage": "sdtm",
+   "keywords": [
+    "pivot_longer()",
+    "bind_rows()",
+    "transmute()"
+   ]
+  },
+  {
+   "title": "Multi-Assessment Domains & Repeated Measures",
+   "desc": "Multi-reader/central-review patterns — recovering reader identity from an ID suffix, overriding unscheduled visits, carrying a categorical code forward, and stacking wide assessment columns.",
+   "stage": "sdtm",
+   "keywords": [
+    "case_when()",
+    "coalesce()",
+    "tidyr::fill()"
+   ]
+  },
+  {
+   "title": "String Handling",
+   "desc": "Cleaning result strings with regex, parsing free-text enumerated lists, splitting long text at a safe boundary, and separating mixed number+letter values into value and qualifier.",
+   "stage": "sdtm",
+   "keywords": [
+    "str_remove()",
+    "separate_rows()",
+    "str_extract()"
+   ]
+  },
+  {
+   "title": "Data Restructuring (Sort, Merge & Reshape)",
+   "desc": "Reorganizing raw records into analysis-ready shape — sorting, merging, long/wide reshaping, expanding multi-select fields, and linking cross-domain records. SAS logic and its tidyverse equivalent shown side by side.",
+   "stage": "adam",
+   "keywords": [
+    "arrange()",
+    "left_join()",
+    "pivot_wider()"
+   ]
+  },
+  {
+   "title": "Variable Attributes & Column Control",
+   "desc": "Centralizing variable labels and controlling output column order for consistent, submission-ready datasets.",
+   "stage": "adam",
+   "keywords": [
+    "attr()",
+    "relocate()"
+   ]
+  },
+  {
+   "title": "Date & Time Derivation",
+   "desc": "Parsing and deriving date/time values — ISO 8601 conversion, partial dates, relative study day, and datetime differences for PK timing.",
+   "stage": "adam",
+   "keywords": [
+    "lubridate",
+    "case_when()",
+    "difftime()"
+   ]
+  },
+  {
+   "title": "Core ADaM Derivations",
+   "desc": "The core set of ADaM-style derivations — treatment-emergent flags, baseline/change from baseline, PARAM/PARAMCD, toxicity grading, population flags, and more.",
+   "stage": "adam",
+   "keywords": [
+    "mutate()",
+    "case_when()",
+    "group_by()"
+   ]
+  },
+  {
+   "title": "String & Numeric Handling",
+   "desc": "Cleaning and transforming raw text and numeric values — string split/concatenate, numeric ↔ character conversion, coalescing multiple sources, and regex extraction.",
+   "stage": "adam",
+   "keywords": [
+    "stringr",
+    "coalesce()",
+    "separate_rows()"
+   ]
+  },
+  {
+   "title": "Validation & Output",
+   "desc": "Checking data integrity and exporting deliverables — structural validation checks and export across multiple datasets in one call.",
+   "stage": "adam",
+   "keywords": [
+    "assertions",
+    "purrr::iwalk()"
+   ]
+  },
+  {
+   "title": "Oncology Response & Time-to-Event",
+   "desc": "Oncology-specific derivations — RECIST lesion classification, best overall response, and PFS/OS time-to-event with censoring.",
+   "stage": "adam",
+   "keywords": [
+    "case_when()",
+    "slice_min()",
+    "pmin()"
+   ]
+  },
+  {
+   "title": "KM Curve Generator",
+   "desc": "Kaplan–Meier survival curves with risk table, median lines, HR annotation table, and RTF output. Built on ADTTE structure.",
+   "stage": "tlf",
+   "keywords": [
+    "R Programming",
+    "ggplot2",
+    "survival",
+    "reporter",
+    "ADTTE"
+   ]
+  },
+  {
+   "title": "Waterfall Plot",
+   "desc": "Best overall response visualization ordered by magnitude of change. BOR label on each bar. Colour by treatment arm. Built on ADRS structure.",
+   "stage": "tlf",
+   "keywords": [
+    "R Programming",
+    "ggplot2",
+    "reporter",
+    "ADRS"
+   ]
+  },
+  {
+   "title": "Spider Plot",
+   "desc": "Individual patient tumor response over time. Longitudinal oncology visualization with discontinued markers. Built on ADTR structure.",
+   "stage": "tlf",
+   "keywords": [
+    "R Programming",
+    "ggplot2",
+    "reporter",
+    "ADTR"
+   ]
+  },
+  {
+   "title": "Swimming Plot",
+   "desc": "Duration on treatment by patient with colour-coded tumor response intervals. Supports discontinued markers and optional event annotations. Built on ADRS structure.",
+   "stage": "tlf",
+   "keywords": [
+    "R Programming",
+    "ggplot2",
+    "reporter",
+    "ADRS"
+   ]
+  },
+  {
+   "title": "Forest Plot",
+   "desc": "Subgroup hazard ratio analysis with 95% CI. YAML-driven workflow: change one parameter to regenerate the full Quarto report. PNG + RTF output. Built on ADSL structure.",
+   "stage": "tlf",
+   "keywords": [
+    "R Programming",
+    "ggplot2",
+    "survival",
+    "Quarto",
+    "ADSL"
+   ]
+  },
+  {
+   "title": "Patient Timeline",
+   "desc": "Multi-domain patient event timeline — standardizes AE, EX, CM, and LB onto one shared time axis, faceted by subject. Interactive tooltips via plotly.",
+   "stage": "tlf",
+   "keywords": [
+    "R Programming",
+    "ggplot2",
+    "dplyr",
+    "plotly",
+    "AE+EX+CM+LB"
+   ]
+  }
+ ]
+}
