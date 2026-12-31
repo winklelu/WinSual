@@ -1,0 +1,242 @@
+---
+title: "Every Career Choice Paves the Way for the Next: Looking Back on 2026"
+description: "On the last day of 2026, a look back at five career stages, from government service to CROs and pharma, the goal behind each one, and how an unexpected change led to useR! 2026 in Warsaw."
+date: 2026-12-31
+categories: [Career, Leadership, Statistical Programmer, Clinical Trials, useR2026, "Quality Leadership & Industry Practice"]
+image: ../images/career_choices_2026_warsaw.png
+format: html
+---
+
+![](../images/career_choices_2026_warsaw.png){fig-alt="Illustration of a speaker presenting data charts to a conference audience, with the Warsaw skyline behind the windows" style="margin-bottom: 1em; border-radius: 8px;" width="478"}
+
+**每一次職涯選擇，都在為下一個可能性鋪路：回顧 2026**
+
+今天是 2026 年的最後一天，想藉著這個機會，回顧這一年發生的重要事情，也重新梳理自己一路走來的職涯歷程。\
+Today is the last day of 2026. I want to take this chance to look back on the important things that happened this year, and to retrace the career path that brought me here.
+
+對我而言，2026 年有兩件特別重要的事：\
+For me, two things in 2026 were especially important:
+
+-   離開一間任職了四年十一個月的藥廠。\
+    Leaving a pharmaceutical company where I had worked for four years and eleven months.
+-   前往波蘭華沙，站上 useR! 2026 的國際研討會舞台。\
+    Traveling to Warsaw, Poland, to speak at an international conference, useR! 2026.
+
+原本，這是兩件彼此獨立的事情，卻因為今年二月的一場組織變革，意外地有了連結。\
+These were two separate things at first. Then an organizational change in February connected them in a way I did not expect.
+
+## 一場意料之外的職涯轉折 \| An Unexpected Turn
+
+今年二月，前公司宣布進行大規模的組織調整，原有的 Statistical Programming 團隊也因此面臨重組，最終留在原團隊的成員不到四分之一。\
+In February, my former company announced a large-scale reorganization. The Statistical Programming team was restructured as well, and in the end, less than a quarter of its members stayed on the original team.
+
+當時，其實有另一個機會，讓我可以跟隨大部分的團隊成員前往一家新公司，繼續與熟悉的夥伴共事。\
+At the time, I had another option: I could follow most of the team to a new company and keep working with people I knew well.
+
+不過，我選擇了另一條路。\
+But I chose a different path.
+
+考量到幾個月後即將前往波蘭華沙參加 useR! 2026，我決定給自己一段沉澱的時間，好好完成想做的事情，同時重新思考下一階段的職涯方向。\
+With useR! 2026 in Warsaw only a few months away, I decided to give myself some time to slow down, finish the things I wanted to do, and rethink the next stage of my career.
+
+回頭看，這次轉折也讓我有機會重新審視過去十多年的職涯發展，以及每一個階段曾經為自己設定的目標。\
+Looking back, this turn also gave me a chance to review more than ten years of my career, and the goal I had set for myself at each stage.
+
+## 01｜研發替代役：從學術走向實務 \| R&D Substitute Service: From Academia to Practice
+
+**職涯目標：建立學術知識與職場實務之間的橋梁。**\
+**Career goal: Build a bridge between academic knowledge and real-world work.**
+
+研發替代役是台灣兵役制度中的一種選擇。雖然這不完全是一般意義上的工作經歷，卻是我認為相當重要的職涯起點。\
+R&D substitute service is one of the options within Taiwan's military service system. It is not quite a job in the usual sense, but I see it as an important starting point for my career.
+
+當時，我希望能夠讓碩士階段所累積的知識與學習能力，更平順地銜接到實際的工作環境，因此選擇在政府機構完成三年的研發替代役。\
+I wanted a smoother move from my master's degree, and the knowledge and learning skills I had built there, into a real working environment. So I chose to complete three years of service at a government agency.
+
+這段期間，我第一次深入接觸正式的職場環境，從公文撰寫、跨部門合作，到全國性活動的規劃與執行，都累積了許多不同的經驗。\
+This was my first deep experience of a formal workplace. From writing official documents and working across departments to planning and running nationwide events, I gained many different kinds of experience.
+
+其中，包含大型健康促進活動、採購作業、記者會籌辦，以及國際會議相關工作。\
+These included large health promotion events, procurement, organizing press conferences, and work related to international meetings.
+
+這些經驗雖然與我後來的統計程式設計工作並不完全相同，卻讓我提早理解，除了專業知識之外，溝通、協調與執行能力，也是職涯中相當重要的一環。\
+This was not quite the same as my later work in statistical programming. But it taught me early on that, beyond professional knowledge, communication, coordination, and the ability to get things done are also an important part of a career.
+
+## 02｜第一家美商 CRO：奠定專業基礎 \| My First US-Based CRO: Laying the Foundation
+
+**職涯目標：建立臨床試驗統計程式設計的專業深度。**\
+**Career goal: Build professional depth in statistical programming for clinical trials.**
+
+結束三年的研發替代役後，我正式進入臨床試驗產業，加入第一家美商 CRO（Contract Research Organization）。\
+After three years of service, I formally entered the clinical trial industry and joined my first US-based CRO (Contract Research Organization).
+
+剛進入公司，我便接觸到一個與大型國際藥廠合作的專案。\
+Soon after I joined, I was working on a project with a large global pharmaceutical company.
+
+無論是資料規模、研究複雜度，或是對於程式設計品質的要求，對當時剛進入這個領域的我而言，都是相當大的挑戰。\
+The size of the data, the complexity of the study, and the expected programming quality were all big challenges for someone so new to the field.
+
+透過團隊合作，以及自己對程式設計的持續學習與投入，我逐漸建立起臨床試驗統計程式設計的專業能力。\
+Through teamwork, and by continuing to learn and put effort into programming, I gradually built my skills in statistical programming for clinical trials.
+
+這段經歷不僅奠定了我的技術基礎，也讓我累積了許多至今仍然珍惜的產業人脈。\
+This experience gave me my technical foundation, along with many industry connections that I still value today.
+
+## 03｜第二家美商 CRO：拓展專業廣度與國際視野 \| My Second US-Based CRO: Broader Skills and a Global View
+
+**職涯目標：在既有的技術基礎上，接觸更多元的專案與國際合作模式。**\
+**Career goal: Build on my technical foundation with more diverse projects and international collaboration.**
+
+隨著專業能力逐漸成熟，我開始思考，是否能夠透過不同的工作環境，接觸更多樣化的任務與挑戰。\
+As my skills matured, I began to wonder whether a different working environment could bring me more varied tasks and challenges.
+
+於是，我加入了另一家大型美商 CRO。\
+So I joined another large US-based CRO.
+
+在這段將近兩年的工作經歷中，最令我印象深刻的，是與英國團隊合作的專案。\
+In my nearly two years there, what stayed with me most was a project with a team in the UK.
+
+除了專業技術上的交流，更需要面對不同國家、語言、文化及工作方式所帶來的溝通挑戰。\
+Beyond the technical exchange, we also had to deal with the communication challenges that come with different countries, languages, cultures, and ways of working.
+
+這段經驗讓我體會到，在國際化的工作環境中，技術能力固然重要，但如何有效地與不同背景的人合作，同樣是一項值得長期培養的能力。\
+It showed me that technical skills matter in an international workplace, but working well with people from different backgrounds is also a skill worth developing over the long term.
+
+## 04｜新創型美商藥廠：從個人貢獻走向團隊領導 \| A US Pharma Start-up: From Individual Contributor to Team Lead
+
+**職涯目標：參與團隊從零到有的建立，並累積管理與領導經驗。**\
+**Career goal: Help build a team from the ground up, and gain management and leadership experience.**
+
+接下來，我獲得了一個加入新創型美商藥廠的機會，這也是我第一次從 CRO 轉入藥廠端工作。\
+Next, I had the opportunity to join a US pharmaceutical start-up. It was also my first move from the CRO side to the pharma side.
+
+當時，我為自己設定了兩個目標：\
+I set two goals for myself:
+
+-   參與建立一個成長中的 Statistical Programming 團隊。\
+    Help build a growing Statistical Programming team.
+-   擔任管理職，累積團隊領導與人員管理經驗。\
+    Take on a management role, and gain experience in leading a team and managing people.
+
+在這三年的工作期間，我與另一位夥伴共同參與團隊的建立，讓原本只有三至四人的 Statistical Programming 團隊，逐漸成長為十人以上的規模，而我也有機會擔任主管，帶領一個五人團隊。\
+Over three years, a colleague and I both took part in building the team. It grew from only three or four people to more than ten, and I had the chance to become a manager and lead a team of five.
+
+除此之外，我們也成功協助一項藥物取得美國 FDA 的核准並正式上市，相關研究成果更發表於《The New England Journal of Medicine》（NEJM）。\
+We also helped a drug gain US FDA approval and reach the market, and the related study results were published in *The New England Journal of Medicine* (NEJM).
+
+這段經歷讓我對臨床試驗產業有了不同的理解，也讓我從一位以個人技術貢獻為主的程式設計師，逐步走向團隊管理與整體成果的交付。\
+This experience gave me a different understanding of the clinical trial industry. Step by step, it also moved me from being a programmer focused on my own technical work toward managing a team and delivering results as a whole.
+
+## 05｜中國藥廠：探索技術創新與流程改善 \| A Chinese Pharma Company: Exploring New Tools and Better Processes
+
+**職涯目標：體驗不同的企業文化，並將專業能力延伸至工具開發與流程創新。**\
+**Career goal: Experience a different company culture, and extend my skills into tool development and process innovation.**
+
+在加入這間公司之前，我的臨床試驗工作經歷主要來自美商企業。因此，當時選擇加入一家中國藥廠，主要有兩個考量。\
+Before this company, my clinical trial experience came mainly from US companies. So I had two main reasons for choosing to join a Chinese pharmaceutical company.
+
+第一，是希望接觸不同的企業文化與工作模式。\
+First, I wanted to experience a different company culture and way of working.
+
+第二，是希望突破過去以專案執行為主的工作框架，進一步探索工具開發與技術創新的可能性。\
+Second, I wanted to go beyond work that was mostly about running projects, and explore what was possible in tool development and technical innovation.
+
+這四年十一個月，也是目前職涯中，我在同一間公司任職最長的一段時間。\
+These four years and eleven months are also the longest I have stayed at one company so far.
+
+其中，有兩項特別值得記錄的經歷。\
+Two experiences from this time are especially worth writing down.
+
+### 帶領 18 人團隊完成 COVID-19 臨床試驗送審 \| Leading an 18-Person Team Through a COVID-19 Trial Submission
+
+在 COVID-19 期間，我有機會擔任一項臨床試驗專案的主要負責人，帶領一個由 18 位成員組成的團隊，在不到三個月的時間內，完成第三期臨床試驗從 SDTM、ADaM、TLF 到 Submission 的相關工作。\
+During COVID-19, I had the opportunity to be the main lead on a clinical trial project. With a team of 18 people, we completed the Phase 3 work from SDTM, ADaM, and TLFs through to submission in less than three months.
+
+最終，相關研究成果也成功發表於《The New England Journal of Medicine》。\
+The study results were later published in *The New England Journal of Medicine*.
+
+這並不是一個人所能完成的成就，而是整個團隊在極具挑戰的時程下，投入大量心力、彼此合作的成果。\
+No one could have done this alone. It was the result of a whole team working together and putting in a great deal of effort on a very challenging timeline.
+
+直到現在，這仍然是我相當珍惜的一段團隊合作經歷。\
+Even now, it is still a team experience I value deeply.
+
+### 從解決工作痛點開始，探索工具開發 \| Starting from Pain Points, Moving into Tool Development
+
+我一直對程式設計保有熱情，也習慣在日常工作中思考：\
+I have always been passionate about programming, and in my daily work I often ask myself:
+
+有沒有哪些重複性的工作，可以透過不同的方法完成？\
+Is there repetitive work that could be done in a different way?
+
+有沒有哪些既有流程，其實還有改善的空間？\
+Are there existing processes that still have room to improve?
+
+其中，一項較具代表性的成果，是透過 Python 與 SAS 開發 CRF Annotation 自動化工具。\
+One of the more representative results is a CRF annotation automation tool I developed with Python and SAS.
+
+藉由減少逐一放置 Annotation 及反覆校正所需的時間，初步估計可節省約 60% 的相關作業時間。\
+By cutting the time spent placing annotations one by one and correcting them again and again, it could save about 60% of the time for this work, based on an initial estimate.
+
+對我而言，這項工具的意義不僅在於提升工作效率，更在於將自己的想法轉化為一個實際應用於團隊工作流程中的解決方案。\
+For me, this tool means more than better efficiency. It turned an idea of mine into a solution that was actually used in the team's workflow.
+
+這些年的開發經驗，也逐漸為我開啟了另一個方向——透過技術創新，為臨床試驗產業創造更多價值。\
+Over the years, this development work has also gradually opened up another direction for me: creating more value for the clinical trial industry through technical innovation.
+
+## 2026｜走出熟悉的環境，與世界交流 \| Stepping Out and Connecting with the World
+
+過去幾年對於工具開發、資料視覺化與工作流程改善的探索，讓我逐漸有機會接觸國際研討會及不同領域的專業人士。\
+In the past few years, exploring tool development, data visualization, and workflow improvement has gradually led me to international conferences and to professionals from different fields.
+
+2026 年，我前往波蘭華沙參加 useR! 2026，完成了一場 Lightning Talk，以及一項 Poster Presentation。\
+In 2026, I traveled to Warsaw, Poland, for useR! 2026, where I gave a Lightning Talk and a Poster Presentation.
+
+此外，我也在 R/Pharma 2026 APAC 發表了一場 Lightning Talk，主題是[在建立 SDTM 之前，結合本地端 LLM、CDISC 規則與人工審閱，提早找出 CRF 原始資料中的合規問題](16-Oct-2026-Upstream-Detection-of-CDISC-Compliance-Issues.qmd)。這是我第一次在研討會上分享 LLM 與臨床試驗流程的結合。\
+I also gave a Lightning Talk at R/Pharma 2026 APAC, on [combining a local LLM, CDISC rules, and human review to find compliance issues in raw CRF data before SDTM is built](16-Oct-2026-Upstream-Detection-of-CDISC-Compliance-Issues.qmd). It was my first conference talk on combining LLMs with the clinical trial workflow.
+
+對我而言，這些經歷的價值，不只是站上國際舞台，而是有機會將自己在工作中累積的思考與解決方案，帶到更廣闊的環境中，與來自不同國家的專業人士交流。\
+For me, the value of these experiences is not only being on an international stage. It is the chance to bring the ideas and solutions I have built up at work into a wider world, and to exchange them with professionals from different countries.
+
+也透過這些交流，重新認識自身能力的價值，以及未來可能的發展方向。\
+These conversations also helped me see the value of my own skills in a new way, and where they might take me in the future.
+
+## 每一次職涯選擇，都在為下一個可能性鋪路 \| Every Career Choice Paves the Way for the Next
+
+回顧這十多年的職涯，我發現自己在每一個階段，似乎都曾經為自己設定不同的目標。\
+Looking back on more than ten years, I see that I seem to have set a different goal for myself at every stage.
+
+從學術走向實務、建立專業深度、拓展國際視野、累積管理經驗，再到探索技術創新與流程改善。\
+From academia to practice, to building professional depth, to gaining a global view, to learning how to manage, and then to exploring technical innovation and process improvement.
+
+我並沒有在職涯的起點，就規劃好一條完整的發展路線。\
+I did not have a complete path planned out when I started.
+
+但我始終相信，在每一次職涯選擇的過程中，除了考量工作本身所提供的條件，也值得問問自己：\
+But I have always believed that with every career choice, besides considering what the job offers, it is also worth asking yourself:
+
+**這份工作能讓我累積什麼？**\
+**What can this job help me build up?**
+
+**我希望透過這段經歷，成為一個具備什麼能力的人？**\
+**What abilities do I hope to have after this experience?**
+
+當我們帶著這些問題做出選擇，並持續投入時間與心力，過去所累積的經驗，往往會在意想不到的時刻，彼此連結，進而創造出新的機會。\
+When we make choices with these questions in mind, and keep putting in time and effort, our past experiences often connect at moments we do not expect, and create new opportunities.
+
+2026 年是一個充滿變化，也充滿收穫的年份。\
+2026 was a year full of change, and also full of rewards.
+
+我離開了熟悉的工作環境，完成了曾經為自己設定的目標，在年底展開了新的工作，也開始探索更多自主創造價值的可能性。\
+I left a familiar workplace, reached goals I had once set for myself, started a new job toward the end of the year, and began to explore more ways to create value on my own initiative.
+
+展望 2027 年，我希望持續保持對技術的熱情與好奇心，探索臨床試驗產業中值得被解決的問題，透過工具開發、資料視覺化與流程創新，創造更多真正具有價值的事物。\
+In 2027, I hope to keep my passion and curiosity for technology, explore the problems worth solving in the clinical trial industry, and create more things of real value through tool development, data visualization, and process innovation.
+
+職涯不一定需要一張完整的地圖，但可以在每一個階段，為自己找到值得前進的方向。\
+A career does not always need a complete map. But at each stage, you can find a direction worth moving toward.
+
+**Stay curious, keep creating.**
+
+再見，2026；你好，2027。\
+Goodbye, 2026. Hello, 2027.
