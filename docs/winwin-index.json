@@ -630,6 +630,18 @@
    ]
   },
   {
+   "title": "By-Visit Table Shell (SAS >> R)",
+   "desc": "Pairs every subject with every planned visit, so rows with no data stay in the summary table as n = 0. SAS POINT= / NOBS= logic explained next to its cross_join() equivalent. RTF output.",
+   "stage": "tlf",
+   "keywords": [
+    "SAS",
+    "R Programming",
+    "cross_join()",
+    "reporter",
+    "ADSL+ADVS"
+   ]
+  },
+  {
    "title": "Forest Plot",
    "desc": "Subgroup hazard ratio analysis with 95% CI. YAML-driven workflow: change one parameter to regenerate the full Quarto report. PNG + RTF output. Built on ADSL structure.",
    "stage": "tlf",
